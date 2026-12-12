@@ -1,0 +1,1773 @@
+{
+ "tiktoken": "0.9.0",
+ "sentences": [
+  {
+   "text": "Câu \"Ăn ốc nói mò\" nghĩa là gì?",
+   "chars": 31,
+   "o200k_base": {
+    "count": 14,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 34,
+      "text": "C",
+      "bytes": "43",
+      "partial": false
+     },
+     {
+      "id": 44950,
+      "text": "âu",
+      "bytes": "c3a275",
+      "partial": false
+     },
+     {
+      "id": 392,
+      "text": " \"",
+      "bytes": "2022",
+      "partial": false
+     },
+     {
+      "id": 36651,
+      "text": "Ă",
+      "bytes": "c482",
+      "partial": false
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 220,
+      "text": " ",
+      "bytes": "20",
+      "partial": false
+     },
+     {
+      "id": 32141,
+      "text": "ốc",
+      "bytes": "e1bb9163",
+      "partial": false
+     },
+     {
+      "id": 58698,
+      "text": " nói",
+      "bytes": "206ec3b369",
+      "partial": false
+     },
+     {
+      "id": 99307,
+      "text": " mò",
+      "bytes": "206dc3b2",
+      "partial": false
+     },
+     {
+      "id": 1,
+      "text": "\"",
+      "bytes": "22",
+      "partial": false
+     },
+     {
+      "id": 118365,
+      "text": " nghĩa",
+      "bytes": "206e6768c4a961",
+      "partial": false
+     },
+     {
+      "id": 8052,
+      "text": " là",
+      "bytes": "206cc3a0",
+      "partial": false
+     },
+     {
+      "id": 58128,
+      "text": " gì",
+      "bytes": "2067c3ac",
+      "partial": false
+     },
+     {
+      "id": 30,
+      "text": "?",
+      "bytes": "3f",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 25,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 34,
+      "text": "C",
+      "bytes": "43",
+      "partial": false
+     },
+     {
+      "id": 9011,
+      "text": "â",
+      "bytes": "c3a2",
+      "partial": false
+     },
+     {
+      "id": 84,
+      "text": "u",
+      "bytes": "75",
+      "partial": false
+     },
+     {
+      "id": 330,
+      "text": " \"",
+      "bytes": "2022",
+      "partial": false
+     },
+     {
+      "id": 128,
+      "text": "�",
+      "bytes": "c4",
+      "partial": true
+     },
+     {
+      "id": 224,
+      "text": "�",
+      "bytes": "82",
+      "partial": true
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 220,
+      "text": " ",
+      "bytes": "20",
+      "partial": false
+     },
+     {
+      "id": 28707,
+      "text": "ố",
+      "bytes": "e1bb91",
+      "partial": false
+     },
+     {
+      "id": 66,
+      "text": "c",
+      "bytes": "63",
+      "partial": false
+     },
+     {
+      "id": 308,
+      "text": " n",
+      "bytes": "206e",
+      "partial": false
+     },
+     {
+      "id": 1832,
+      "text": "ó",
+      "bytes": "c3b3",
+      "partial": false
+     },
+     {
+      "id": 72,
+      "text": "i",
+      "bytes": "69",
+      "partial": false
+     },
+     {
+      "id": 296,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 22980,
+      "text": "ò",
+      "bytes": "c3b2",
+      "partial": false
+     },
+     {
+      "id": 1,
+      "text": "\"",
+      "bytes": "22",
+      "partial": false
+     },
+     {
+      "id": 308,
+      "text": " n",
+      "bytes": "206e",
+      "partial": false
+     },
+     {
+      "id": 876,
+      "text": "gh",
+      "bytes": "6768",
+      "partial": false
+     },
+     {
+      "id": 128,
+      "text": "�",
+      "bytes": "c4",
+      "partial": true
+     },
+     {
+      "id": 102,
+      "text": "�",
+      "bytes": "a9",
+      "partial": true
+     },
+     {
+      "id": 64,
+      "text": "a",
+      "bytes": "61",
+      "partial": false
+     },
+     {
+      "id": 39015,
+      "text": " là",
+      "bytes": "206cc3a0",
+      "partial": false
+     },
+     {
+      "id": 342,
+      "text": " g",
+      "bytes": "2067",
+      "partial": false
+     },
+     {
+      "id": 24439,
+      "text": "ì",
+      "bytes": "c3ac",
+      "partial": false
+     },
+     {
+      "id": 30,
+      "text": "?",
+      "bytes": "3f",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ăn ốc nói mò",
+   "chars": 12,
+   "o200k_base": {
+    "count": 6,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 36651,
+      "text": "Ă",
+      "bytes": "c482",
+      "partial": false
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 220,
+      "text": " ",
+      "bytes": "20",
+      "partial": false
+     },
+     {
+      "id": 32141,
+      "text": "ốc",
+      "bytes": "e1bb9163",
+      "partial": false
+     },
+     {
+      "id": 58698,
+      "text": " nói",
+      "bytes": "206ec3b369",
+      "partial": false
+     },
+     {
+      "id": 99307,
+      "text": " mò",
+      "bytes": "206dc3b2",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 11,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 128,
+      "text": "�",
+      "bytes": "c4",
+      "partial": true
+     },
+     {
+      "id": 224,
+      "text": "�",
+      "bytes": "82",
+      "partial": true
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 220,
+      "text": " ",
+      "bytes": "20",
+      "partial": false
+     },
+     {
+      "id": 28707,
+      "text": "ố",
+      "bytes": "e1bb91",
+      "partial": false
+     },
+     {
+      "id": 66,
+      "text": "c",
+      "bytes": "63",
+      "partial": false
+     },
+     {
+      "id": 308,
+      "text": " n",
+      "bytes": "206e",
+      "partial": false
+     },
+     {
+      "id": 1832,
+      "text": "ó",
+      "bytes": "c3b3",
+      "partial": false
+     },
+     {
+      "id": 72,
+      "text": "i",
+      "bytes": "69",
+      "partial": false
+     },
+     {
+      "id": 296,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 22980,
+      "text": "ò",
+      "bytes": "c3b2",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "An oc noi mo nghia la gi?",
+   "chars": 25,
+   "o200k_base": {
+    "count": 9,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 2223,
+      "text": "An",
+      "bytes": "416e",
+      "partial": false
+     },
+     {
+      "id": 9155,
+      "text": " oc",
+      "bytes": "206f63",
+      "partial": false
+     },
+     {
+      "id": 42764,
+      "text": " noi",
+      "bytes": "206e6f69",
+      "partial": false
+     },
+     {
+      "id": 2093,
+      "text": " mo",
+      "bytes": "206d6f",
+      "partial": false
+     },
+     {
+      "id": 17753,
+      "text": " ngh",
+      "bytes": "206e6768",
+      "partial": false
+     },
+     {
+      "id": 535,
+      "text": "ia",
+      "bytes": "6961",
+      "partial": false
+     },
+     {
+      "id": 557,
+      "text": " la",
+      "bytes": "206c61",
+      "partial": false
+     },
+     {
+      "id": 6171,
+      "text": " gi",
+      "bytes": "206769",
+      "partial": false
+     },
+     {
+      "id": 30,
+      "text": "?",
+      "bytes": "3f",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 10,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 2127,
+      "text": "An",
+      "bytes": "416e",
+      "partial": false
+     },
+     {
+      "id": 18274,
+      "text": " oc",
+      "bytes": "206f63",
+      "partial": false
+     },
+     {
+      "id": 58210,
+      "text": " noi",
+      "bytes": "206e6f69",
+      "partial": false
+     },
+     {
+      "id": 4647,
+      "text": " mo",
+      "bytes": "206d6f",
+      "partial": false
+     },
+     {
+      "id": 308,
+      "text": " n",
+      "bytes": "206e",
+      "partial": false
+     },
+     {
+      "id": 876,
+      "text": "gh",
+      "bytes": "6768",
+      "partial": false
+     },
+     {
+      "id": 689,
+      "text": "ia",
+      "bytes": "6961",
+      "partial": false
+     },
+     {
+      "id": 1208,
+      "text": " la",
+      "bytes": "206c61",
+      "partial": false
+     },
+     {
+      "id": 13845,
+      "text": " gi",
+      "bytes": "206769",
+      "partial": false
+     },
+     {
+      "id": 30,
+      "text": "?",
+      "bytes": "3f",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "Chuồn chuồn bay thấp thì mưa. Hôm nay Đà Nẵng có mưa không?",
+   "chars": 59,
+   "o200k_base": {
+    "count": 23,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 161496,
+      "text": "Chu",
+      "bytes": "436875",
+      "partial": false
+     },
+     {
+      "id": 59893,
+      "text": "ồn",
+      "bytes": "e1bb936e",
+      "partial": false
+     },
+     {
+      "id": 29148,
+      "text": " chu",
+      "bytes": "20636875",
+      "partial": false
+     },
+     {
+      "id": 59893,
+      "text": "ồn",
+      "bytes": "e1bb936e",
+      "partial": false
+     },
+     {
+      "id": 17455,
+      "text": " bay",
+      "bytes": "20626179",
+      "partial": false
+     },
+     {
+      "id": 188352,
+      "text": " thấp",
+      "bytes": "207468e1baa570",
+      "partial": false
+     },
+     {
+      "id": 36595,
+      "text": " thì",
+      "bytes": "207468c3ac",
+      "partial": false
+     },
+     {
+      "id": 284,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 43653,
+      "text": "ưa",
+      "bytes": "c6b061",
+      "partial": false
+     },
+     {
+      "id": 13,
+      "text": ".",
+      "bytes": "2e",
+      "partial": false
+     },
+     {
+      "id": 487,
+      "text": " H",
+      "bytes": "2048",
+      "partial": false
+     },
+     {
+      "id": 28996,
+      "text": "ôm",
+      "bytes": "c3b46d",
+      "partial": false
+     },
+     {
+      "id": 47447,
+      "text": " nay",
+      "bytes": "206e6179",
+      "partial": false
+     },
+     {
+      "id": 17797,
+      "text": " Đ",
+      "bytes": "20c490",
+      "partial": false
+     },
+     {
+      "id": 708,
+      "text": "à",
+      "bytes": "c3a0",
+      "partial": false
+     },
+     {
+      "id": 478,
+      "text": " N",
+      "bytes": "204e",
+      "partial": false
+     },
+     {
+      "id": 75173,
+      "text": "ẵ",
+      "bytes": "e1bab5",
+      "partial": false
+     },
+     {
+      "id": 892,
+      "text": "ng",
+      "bytes": "6e67",
+      "partial": false
+     },
+     {
+      "id": 7694,
+      "text": " có",
+      "bytes": "2063c3b3",
+      "partial": false
+     },
+     {
+      "id": 284,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 43653,
+      "text": "ưa",
+      "bytes": "c6b061",
+      "partial": false
+     },
+     {
+      "id": 16429,
+      "text": " không",
+      "bytes": "206b68c3b46e67",
+      "partial": false
+     },
+     {
+      "id": 30,
+      "text": "?",
+      "bytes": "3f",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 31,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 1163,
+      "text": "Ch",
+      "bytes": "4368",
+      "partial": false
+     },
+     {
+      "id": 84,
+      "text": "u",
+      "bytes": "75",
+      "partial": false
+     },
+     {
+      "id": 71780,
+      "text": "ồ",
+      "bytes": "e1bb93",
+      "partial": false
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 96899,
+      "text": " chu",
+      "bytes": "20636875",
+      "partial": false
+     },
+     {
+      "id": 71780,
+      "text": "ồ",
+      "bytes": "e1bb93",
+      "partial": false
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 23542,
+      "text": " bay",
+      "bytes": "20626179",
+      "partial": false
+     },
+     {
+      "id": 270,
+      "text": " th",
+      "bytes": "207468",
+      "partial": false
+     },
+     {
+      "id": 32935,
+      "text": "ấ",
+      "bytes": "e1baa5",
+      "partial": false
+     },
+     {
+      "id": 79,
+      "text": "p",
+      "bytes": "70",
+      "partial": false
+     },
+     {
+      "id": 270,
+      "text": " th",
+      "bytes": "207468",
+      "partial": false
+     },
+     {
+      "id": 24439,
+      "text": "ì",
+      "bytes": "c3ac",
+      "partial": false
+     },
+     {
+      "id": 296,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 93458,
+      "text": "ưa",
+      "bytes": "c6b061",
+      "partial": false
+     },
+     {
+      "id": 13,
+      "text": ".",
+      "bytes": "2e",
+      "partial": false
+     },
+     {
+      "id": 473,
+      "text": " H",
+      "bytes": "2048",
+      "partial": false
+     },
+     {
+      "id": 95465,
+      "text": "ôm",
+      "bytes": "c3b46d",
+      "partial": false
+     },
+     {
+      "id": 308,
+      "text": " n",
+      "bytes": "206e",
+      "partial": false
+     },
+     {
+      "id": 352,
+      "text": "ay",
+      "bytes": "6179",
+      "partial": false
+     },
+     {
+      "id": 51427,
+      "text": " Đ",
+      "bytes": "20c490",
+      "partial": false
+     },
+     {
+      "id": 6496,
+      "text": "à",
+      "bytes": "c3a0",
+      "partial": false
+     },
+     {
+      "id": 452,
+      "text": " N",
+      "bytes": "204e",
+      "partial": false
+     },
+     {
+      "id": 6655,
+      "text": "�",
+      "bytes": "e1ba",
+      "partial": true
+     },
+     {
+      "id": 113,
+      "text": "�",
+      "bytes": "b5",
+      "partial": true
+     },
+     {
+      "id": 983,
+      "text": "ng",
+      "bytes": "6e67",
+      "partial": false
+     },
+     {
+      "id": 29876,
+      "text": " có",
+      "bytes": "2063c3b3",
+      "partial": false
+     },
+     {
+      "id": 296,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 93458,
+      "text": "ưa",
+      "bytes": "c6b061",
+      "partial": false
+     },
+     {
+      "id": 54137,
+      "text": " không",
+      "bytes": "206b68c3b46e67",
+      "partial": false
+     },
+     {
+      "id": 30,
+      "text": "?",
+      "bytes": "3f",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "What does this proverb mean?",
+   "chars": 28,
+   "o200k_base": {
+    "count": 6,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 4827,
+      "text": "What",
+      "bytes": "57686174",
+      "partial": false
+     },
+     {
+      "id": 2226,
+      "text": " does",
+      "bytes": "20646f6573",
+      "partial": false
+     },
+     {
+      "id": 495,
+      "text": " this",
+      "bytes": "2074686973",
+      "partial": false
+     },
+     {
+      "id": 128722,
+      "text": " proverb",
+      "bytes": "2070726f76657262",
+      "partial": false
+     },
+     {
+      "id": 4774,
+      "text": " mean",
+      "bytes": "206d65616e",
+      "partial": false
+     },
+     {
+      "id": 30,
+      "text": "?",
+      "bytes": "3f",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 6,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 3923,
+      "text": "What",
+      "bytes": "57686174",
+      "partial": false
+     },
+     {
+      "id": 1587,
+      "text": " does",
+      "bytes": "20646f6573",
+      "partial": false
+     },
+     {
+      "id": 420,
+      "text": " this",
+      "bytes": "2074686973",
+      "partial": false
+     },
+     {
+      "id": 79538,
+      "text": " proverb",
+      "bytes": "2070726f76657262",
+      "partial": false
+     },
+     {
+      "id": 3152,
+      "text": " mean",
+      "bytes": "206d65616e",
+      "partial": false
+     },
+     {
+      "id": 30,
+      "text": "?",
+      "bytes": "3f",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "Gần mực thì đen, gần đèn thì sáng.",
+   "chars": 34,
+   "o200k_base": {
+    "count": 14,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 38,
+      "text": "G",
+      "bytes": "47",
+      "partial": false
+     },
+     {
+      "id": 17856,
+      "text": "ần",
+      "bytes": "e1baa76e",
+      "partial": false
+     },
+     {
+      "id": 284,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 21753,
+      "text": "ực",
+      "bytes": "e1bbb163",
+      "partial": false
+     },
+     {
+      "id": 36595,
+      "text": " thì",
+      "bytes": "207468c3ac",
+      "partial": false
+     },
+     {
+      "id": 2778,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 262,
+      "text": "en",
+      "bytes": "656e",
+      "partial": false
+     },
+     {
+      "id": 11,
+      "text": ",",
+      "bytes": "2c",
+      "partial": false
+     },
+     {
+      "id": 97234,
+      "text": " gần",
+      "bytes": "2067e1baa76e",
+      "partial": false
+     },
+     {
+      "id": 2778,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 18534,
+      "text": "èn",
+      "bytes": "c3a86e",
+      "partial": false
+     },
+     {
+      "id": 36595,
+      "text": " thì",
+      "bytes": "207468c3ac",
+      "partial": false
+     },
+     {
+      "id": 89172,
+      "text": " sáng",
+      "bytes": "2073c3a16e67",
+      "partial": false
+     },
+     {
+      "id": 13,
+      "text": ".",
+      "bytes": "2e",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 20,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 38,
+      "text": "G",
+      "bytes": "47",
+      "partial": false
+     },
+     {
+      "id": 70711,
+      "text": "ần",
+      "bytes": "e1baa76e",
+      "partial": false
+     },
+     {
+      "id": 296,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 93402,
+      "text": "ực",
+      "bytes": "e1bbb163",
+      "partial": false
+     },
+     {
+      "id": 270,
+      "text": " th",
+      "bytes": "207468",
+      "partial": false
+     },
+     {
+      "id": 24439,
+      "text": "ì",
+      "bytes": "c3ac",
+      "partial": false
+     },
+     {
+      "id": 15199,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 268,
+      "text": "en",
+      "bytes": "656e",
+      "partial": false
+     },
+     {
+      "id": 11,
+      "text": ",",
+      "bytes": "2c",
+      "partial": false
+     },
+     {
+      "id": 342,
+      "text": " g",
+      "bytes": "2067",
+      "partial": false
+     },
+     {
+      "id": 70711,
+      "text": "ần",
+      "bytes": "e1baa76e",
+      "partial": false
+     },
+     {
+      "id": 15199,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 4558,
+      "text": "è",
+      "bytes": "c3a8",
+      "partial": false
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 270,
+      "text": " th",
+      "bytes": "207468",
+      "partial": false
+     },
+     {
+      "id": 24439,
+      "text": "ì",
+      "bytes": "c3ac",
+      "partial": false
+     },
+     {
+      "id": 274,
+      "text": " s",
+      "bytes": "2073",
+      "partial": false
+     },
+     {
+      "id": 1995,
+      "text": "á",
+      "bytes": "c3a1",
+      "partial": false
+     },
+     {
+      "id": 983,
+      "text": "ng",
+      "bytes": "6e67",
+      "partial": false
+     },
+     {
+      "id": 13,
+      "text": ".",
+      "bytes": "2e",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "Nước chảy đá mòn. Ăn cháo đá bát.",
+   "chars": 33,
+   "o200k_base": {
+    "count": 17,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 45,
+      "text": "N",
+      "bytes": "4e",
+      "partial": false
+     },
+     {
+      "id": 22368,
+      "text": "ước",
+      "bytes": "c6b0e1bb9b63",
+      "partial": false
+     },
+     {
+      "id": 549,
+      "text": " ch",
+      "bytes": "206368",
+      "partial": false
+     },
+     {
+      "id": 103631,
+      "text": "ảy",
+      "bytes": "e1baa379",
+      "partial": false
+     },
+     {
+      "id": 71548,
+      "text": " đá",
+      "bytes": "20c491c3a1",
+      "partial": false
+     },
+     {
+      "id": 284,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 25252,
+      "text": "òn",
+      "bytes": "c3b26e",
+      "partial": false
+     },
+     {
+      "id": 13,
+      "text": ".",
+      "bytes": "2e",
+      "partial": false
+     },
+     {
+      "id": 7781,
+      "text": " �",
+      "bytes": "20c4",
+      "partial": true
+     },
+     {
+      "id": 224,
+      "text": "�",
+      "bytes": "82",
+      "partial": true
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 87242,
+      "text": " chá",
+      "bytes": "206368c3a1",
+      "partial": false
+     },
+     {
+      "id": 78,
+      "text": "o",
+      "bytes": "6f",
+      "partial": false
+     },
+     {
+      "id": 71548,
+      "text": " đá",
+      "bytes": "20c491c3a1",
+      "partial": false
+     },
+     {
+      "id": 287,
+      "text": " b",
+      "bytes": "2062",
+      "partial": false
+     },
+     {
+      "id": 5610,
+      "text": "át",
+      "bytes": "c3a174",
+      "partial": false
+     },
+     {
+      "id": 13,
+      "text": ".",
+      "bytes": "2e",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 22,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 45,
+      "text": "N",
+      "bytes": "4e",
+      "partial": false
+     },
+     {
+      "id": 83058,
+      "text": "ướ",
+      "bytes": "c6b0e1bb9b",
+      "partial": false
+     },
+     {
+      "id": 66,
+      "text": "c",
+      "bytes": "63",
+      "partial": false
+     },
+     {
+      "id": 523,
+      "text": " ch",
+      "bytes": "206368",
+      "partial": false
+     },
+     {
+      "id": 22490,
+      "text": "ả",
+      "bytes": "e1baa3",
+      "partial": false
+     },
+     {
+      "id": 88,
+      "text": "y",
+      "bytes": "79",
+      "partial": false
+     },
+     {
+      "id": 15199,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 1995,
+      "text": "á",
+      "bytes": "c3a1",
+      "partial": false
+     },
+     {
+      "id": 296,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 22980,
+      "text": "ò",
+      "bytes": "c3b2",
+      "partial": false
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 13,
+      "text": ".",
+      "bytes": "2e",
+      "partial": false
+     },
+     {
+      "id": 10044,
+      "text": " �",
+      "bytes": "20c4",
+      "partial": true
+     },
+     {
+      "id": 224,
+      "text": "�",
+      "bytes": "82",
+      "partial": true
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     },
+     {
+      "id": 523,
+      "text": " ch",
+      "bytes": "206368",
+      "partial": false
+     },
+     {
+      "id": 78789,
+      "text": "áo",
+      "bytes": "c3a16f",
+      "partial": false
+     },
+     {
+      "id": 15199,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 1995,
+      "text": "á",
+      "bytes": "c3a1",
+      "partial": false
+     },
+     {
+      "id": 293,
+      "text": " b",
+      "bytes": "2062",
+      "partial": false
+     },
+     {
+      "id": 17099,
+      "text": "át",
+      "bytes": "c3a174",
+      "partial": false
+     },
+     {
+      "id": 13,
+      "text": ".",
+      "bytes": "2e",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "Uống nước nhớ nguồn",
+   "chars": 19,
+   "o200k_base": {
+    "count": 5,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 52,
+      "text": "U",
+      "bytes": "55",
+      "partial": false
+     },
+     {
+      "id": 30171,
+      "text": "ống",
+      "bytes": "e1bb916e67",
+      "partial": false
+     },
+     {
+      "id": 42131,
+      "text": " nước",
+      "bytes": "206ec6b0e1bb9b63",
+      "partial": false
+     },
+     {
+      "id": 163332,
+      "text": " nhớ",
+      "bytes": "206e68e1bb9b",
+      "partial": false
+     },
+     {
+      "id": 128302,
+      "text": " nguồn",
+      "bytes": "206e6775e1bb936e",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 11,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 52,
+      "text": "U",
+      "bytes": "55",
+      "partial": false
+     },
+     {
+      "id": 90308,
+      "text": "ống",
+      "bytes": "e1bb916e67",
+      "partial": false
+     },
+     {
+      "id": 308,
+      "text": " n",
+      "bytes": "206e",
+      "partial": false
+     },
+     {
+      "id": 83058,
+      "text": "ướ",
+      "bytes": "c6b0e1bb9b",
+      "partial": false
+     },
+     {
+      "id": 66,
+      "text": "c",
+      "bytes": "63",
+      "partial": false
+     },
+     {
+      "id": 20921,
+      "text": " nh",
+      "bytes": "206e68",
+      "partial": false
+     },
+     {
+      "id": 45006,
+      "text": "ớ",
+      "bytes": "e1bb9b",
+      "partial": false
+     },
+     {
+      "id": 7933,
+      "text": " ng",
+      "bytes": "206e67",
+      "partial": false
+     },
+     {
+      "id": 84,
+      "text": "u",
+      "bytes": "75",
+      "partial": false
+     },
+     {
+      "id": 71780,
+      "text": "ồ",
+      "bytes": "e1bb93",
+      "partial": false
+     },
+     {
+      "id": 77,
+      "text": "n",
+      "bytes": "6e",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "con mèo đuổi con chuột",
+   "chars": 22,
+   "o200k_base": {
+    "count": 9,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 542,
+      "text": "con",
+      "bytes": "636f6e",
+      "partial": false
+     },
+     {
+      "id": 120565,
+      "text": " mè",
+      "bytes": "206dc3a8",
+      "partial": false
+     },
+     {
+      "id": 78,
+      "text": "o",
+      "bytes": "6f",
+      "partial": false
+     },
+     {
+      "id": 2778,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 84,
+      "text": "u",
+      "bytes": "75",
+      "partial": false
+     },
+     {
+      "id": 35392,
+      "text": "ổi",
+      "bytes": "e1bb9569",
+      "partial": false
+     },
+     {
+      "id": 406,
+      "text": " con",
+      "bytes": "20636f6e",
+      "partial": false
+     },
+     {
+      "id": 29148,
+      "text": " chu",
+      "bytes": "20636875",
+      "partial": false
+     },
+     {
+      "id": 15421,
+      "text": "ột",
+      "bytes": "e1bb9974",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 10,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 444,
+      "text": "con",
+      "bytes": "636f6e",
+      "partial": false
+     },
+     {
+      "id": 296,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 4558,
+      "text": "è",
+      "bytes": "c3a8",
+      "partial": false
+     },
+     {
+      "id": 78,
+      "text": "o",
+      "bytes": "6f",
+      "partial": false
+     },
+     {
+      "id": 15199,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 84,
+      "text": "u",
+      "bytes": "75",
+      "partial": false
+     },
+     {
+      "id": 98616,
+      "text": "ổi",
+      "bytes": "e1bb9569",
+      "partial": false
+     },
+     {
+      "id": 390,
+      "text": " con",
+      "bytes": "20636f6e",
+      "partial": false
+     },
+     {
+      "id": 96899,
+      "text": " chu",
+      "bytes": "20636875",
+      "partial": false
+     },
+     {
+      "id": 95413,
+      "text": "ột",
+      "bytes": "e1bb9974",
+      "partial": false
+     }
+    ]
+   }
+  },
+  {
+   "text": "con chuột đuổi con mèo",
+   "chars": 22,
+   "o200k_base": {
+    "count": 9,
+    "n_vocab": 200019,
+    "tokens": [
+     {
+      "id": 542,
+      "text": "con",
+      "bytes": "636f6e",
+      "partial": false
+     },
+     {
+      "id": 29148,
+      "text": " chu",
+      "bytes": "20636875",
+      "partial": false
+     },
+     {
+      "id": 15421,
+      "text": "ột",
+      "bytes": "e1bb9974",
+      "partial": false
+     },
+     {
+      "id": 2778,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 84,
+      "text": "u",
+      "bytes": "75",
+      "partial": false
+     },
+     {
+      "id": 35392,
+      "text": "ổi",
+      "bytes": "e1bb9569",
+      "partial": false
+     },
+     {
+      "id": 406,
+      "text": " con",
+      "bytes": "20636f6e",
+      "partial": false
+     },
+     {
+      "id": 120565,
+      "text": " mè",
+      "bytes": "206dc3a8",
+      "partial": false
+     },
+     {
+      "id": 78,
+      "text": "o",
+      "bytes": "6f",
+      "partial": false
+     }
+    ]
+   },
+   "cl100k_base": {
+    "count": 10,
+    "n_vocab": 100277,
+    "tokens": [
+     {
+      "id": 444,
+      "text": "con",
+      "bytes": "636f6e",
+      "partial": false
+     },
+     {
+      "id": 96899,
+      "text": " chu",
+      "bytes": "20636875",
+      "partial": false
+     },
+     {
+      "id": 95413,
+      "text": "ột",
+      "bytes": "e1bb9974",
+      "partial": false
+     },
+     {
+      "id": 15199,
+      "text": " đ",
+      "bytes": "20c491",
+      "partial": false
+     },
+     {
+      "id": 84,
+      "text": "u",
+      "bytes": "75",
+      "partial": false
+     },
+     {
+      "id": 98616,
+      "text": "ổi",
+      "bytes": "e1bb9569",
+      "partial": false
+     },
+     {
+      "id": 390,
+      "text": " con",
+      "bytes": "20636f6e",
+      "partial": false
+     },
+     {
+      "id": 296,
+      "text": " m",
+      "bytes": "206d",
+      "partial": false
+     },
+     {
+      "id": 4558,
+      "text": "è",
+      "bytes": "c3a8",
+      "partial": false
+     },
+     {
+      "id": 78,
+      "text": "o",
+      "bytes": "6f",
+      "partial": false
+     }
+    ]
+   }
+  }
+ ]
+}

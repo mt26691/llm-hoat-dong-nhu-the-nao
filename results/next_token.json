@@ -1,0 +1,5450 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "cases": {
+  "khong-so-tay": {
+   "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nCâu \"Ăn ốc nói mò\" nghĩa là gì? Trả lời ngắn.<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_tokens": 49,
+   "steps": [
+    {
+     "candidates": [
+      {
+       "id": 34,
+       "piece": "C",
+       "p": 0.5323,
+       "logit": 22.402
+      },
+      {
+       "id": 46316,
+       "piece": "\"C",
+       "p": 0.1963,
+       "logit": 21.404
+      },
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.1855,
+       "logit": 21.347
+      },
+      {
+       "id": 73527,
+       "piece": "\"M",
+       "p": 0.0303,
+       "logit": 19.534
+      },
+      {
+       "id": 40225,
+       "piece": "Đ",
+       "p": 0.0119,
+       "logit": 18.598
+      },
+      {
+       "id": 92366,
+       "piece": "\"N",
+       "p": 0.0056,
+       "logit": 17.843
+      },
+      {
+       "id": 1282,
+       "piece": "Tr",
+       "p": 0.0048,
+       "logit": 17.685
+      },
+      {
+       "id": 73630,
+       "piece": "\"L",
+       "p": 0.0042,
+       "logit": 17.556
+      }
+     ],
+     "chosen": "C"
+    },
+    {
+     "candidates": [
+      {
+       "id": 124692,
+       "piece": "âu",
+       "p": 0.9983,
+       "logit": 26.399
+      },
+      {
+       "id": 50483,
+       "piece": "ụ",
+       "p": 0.0015,
+       "logit": 19.896
+      },
+      {
+       "id": 2185,
+       "piece": "ung",
+       "p": 0.0,
+       "logit": 16.391
+      },
+      {
+       "id": 6654,
+       "piece": "ú",
+       "p": 0.0,
+       "logit": 15.692
+      },
+      {
+       "id": 24015,
+       "piece": "ông",
+       "p": 0.0,
+       "logit": 15.349
+      },
+      {
+       "id": 1794,
+       "piece": "ó",
+       "p": 0.0,
+       "logit": 15.231
+      },
+      {
+       "id": 124626,
+       "piece": "ăn",
+       "p": 0.0,
+       "logit": 14.959
+      },
+      {
+       "id": 21742,
+       "piece": "ả",
+       "p": 0.0,
+       "logit": 14.939
+      }
+     ],
+     "chosen": "âu"
+    },
+    {
+     "candidates": [
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.9872,
+       "logit": 21.291
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0047,
+       "logit": 15.942
+      },
+      {
+       "id": 96535,
+       "piece": " này",
+       "p": 0.0029,
+       "logit": 15.464
+      },
+      {
+       "id": 128884,
+       "piece": " tục",
+       "p": 0.0014,
+       "logit": 14.745
+      },
+      {
+       "id": 1036,
+       "piece": " “",
+       "p": 0.0009,
+       "logit": 14.244
+      },
+      {
+       "id": 364,
+       "piece": " '",
+       "p": 0.0003,
+       "logit": 13.129
+      },
+      {
+       "id": 1319,
+       "piece": " ph",
+       "p": 0.0002,
+       "logit": 12.953
+      },
+      {
+       "id": 98896,
+       "piece": " danh",
+       "p": 0.0002,
+       "logit": 12.691
+      }
+     ],
+     "chosen": " \""
+    },
+    {
+     "candidates": [
+      {
+       "id": 133321,
+       "piece": "Ă",
+       "p": 0.8456,
+       "logit": 23.084
+      },
+      {
+       "id": 124626,
+       "piece": "ăn",
+       "p": 0.1365,
+       "logit": 21.26
+      },
+      {
+       "id": 128442,
+       "piece": " ăn",
+       "p": 0.0168,
+       "logit": 19.167
+      },
+      {
+       "id": 6705,
+       "piece": "ă",
+       "p": 0.0001,
+       "logit": 14.224
+      },
+      {
+       "id": 32,
+       "piece": "A",
+       "p": 0.0001,
+       "logit": 14.217
+      },
+      {
+       "id": 43701,
+       "piece": "Á",
+       "p": 0.0001,
+       "logit": 13.996
+      },
+      {
+       "id": 2082,
+       "piece": "An",
+       "p": 0.0001,
+       "logit": 13.916
+      },
+      {
+       "id": 32795,
+       "piece": "Â",
+       "p": 0.0001,
+       "logit": 13.734
+      }
+     ],
+     "chosen": "Ă"
+    },
+    {
+     "candidates": [
+      {
+       "id": 77,
+       "piece": "n",
+       "p": 1.0,
+       "logit": 27.159
+      },
+      {
+       "id": 7370,
+       "piece": "nn",
+       "p": 0.0,
+       "logit": 15.161
+      },
+      {
+       "id": 76,
+       "piece": "m",
+       "p": 0.0,
+       "logit": 14.54
+      },
+      {
+       "id": 45,
+       "piece": "N",
+       "p": 0.0,
+       "logit": 14.016
+      },
+      {
+       "id": 43786,
+       "piece": "'n",
+       "p": 0.0,
+       "logit": 13.863
+      },
+      {
+       "id": 86749,
+       "piece": "nP",
+       "p": 0.0,
+       "logit": 13.527
+      },
+      {
+       "id": 2108,
+       "piece": "н",
+       "p": 0.0,
+       "logit": 13.518
+      },
+      {
+       "id": 968,
+       "piece": "ng",
+       "p": 0.0,
+       "logit": 13.358
+      }
+     ],
+     "chosen": "n"
+    },
+    {
+     "candidates": [
+      {
+       "id": 220,
+       "piece": " ",
+       "p": 0.9996,
+       "logit": 23.155
+      },
+      {
+       "id": 7777,
+       "piece": " ng",
+       "p": 0.0,
+       "logit": 13.214
+      },
+      {
+       "id": 14845,
+       "piece": " ao",
+       "p": 0.0,
+       "logit": 13.01
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0,
+       "logit": 12.135
+      },
+      {
+       "id": 128382,
+       "piece": " gì",
+       "p": 0.0,
+       "logit": 12.127
+      },
+      {
+       "id": 308,
+       "piece": " n",
+       "p": 0.0,
+       "logit": 12.003
+      },
+      {
+       "id": 297,
+       "piece": " o",
+       "p": 0.0,
+       "logit": 11.888
+      },
+      {
+       "id": 58701,
+       "piece": " cá",
+       "p": 0.0,
+       "logit": 11.873
+      }
+     ],
+     "chosen": " "
+    },
+    {
+     "candidates": [
+      {
+       "id": 124504,
+       "piece": "ốc",
+       "p": 0.9993,
+       "logit": 25.972
+      },
+      {
+       "id": 125877,
+       "piece": "óc",
+       "p": 0.0004,
+       "logit": 18.114
+      },
+      {
+       "id": 29341,
+       "piece": "ác",
+       "p": 0.0001,
+       "logit": 17.07
+      },
+      {
+       "id": 132540,
+       "piece": "ớt",
+       "p": 0.0001,
+       "logit": 16.299
+      },
+      {
+       "id": 135211,
+       "piece": "Ố",
+       "p": 0.0,
+       "logit": 15.654
+      },
+      {
+       "id": 27607,
+       "piece": "ố",
+       "p": 0.0,
+       "logit": 15.416
+      },
+      {
+       "id": 38715,
+       "piece": "ơ",
+       "p": 0.0,
+       "logit": 14.461
+      },
+      {
+       "id": 89208,
+       "piece": "ống",
+       "p": 0.0,
+       "logit": 14.115
+      }
+     ],
+     "chosen": "ốc"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.9943,
+       "logit": 20.811
+      },
+      {
+       "id": 1977,
+       "piece": " say",
+       "p": 0.0017,
+       "logit": 14.427
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.001,
+       "logit": 13.885
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0003,
+       "logit": 12.543
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.0002,
+       "logit": 12.233
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0002,
+       "logit": 12.215
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0001,
+       "logit": 11.491
+      },
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.0001,
+       "logit": 11.478
+      }
+     ],
+     "chosen": " nói"
+    },
+    {
+     "candidates": [
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.9992,
+       "logit": 22.236
+      },
+      {
+       "id": 364,
+       "piece": " '",
+       "p": 0.0001,
+       "logit": 13.371
+      },
+      {
+       "id": 220,
+       "piece": " ",
+       "p": 0.0001,
+       "logit": 12.582
+      },
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.0,
+       "logit": 11.957
+      },
+      {
+       "id": 128382,
+       "piece": " gì",
+       "p": 0.0,
+       "logit": 11.87
+      },
+      {
+       "id": 9497,
+       "piece": " mi",
+       "p": 0.0,
+       "logit": 11.508
+      },
+      {
+       "id": 326,
+       "piece": " l",
+       "p": 0.0,
+       "logit": 11.33
+      },
+      {
+       "id": 308,
+       "piece": " n",
+       "p": 0.0,
+       "logit": 11.275
+      }
+     ],
+     "chosen": " m"
+    },
+    {
+     "candidates": [
+      {
+       "id": 22190,
+       "piece": "ò",
+       "p": 0.9994,
+       "logit": 23.961
+      },
+      {
+       "id": 85142,
+       "piece": "ỏ",
+       "p": 0.0003,
+       "logit": 15.754
+      },
+      {
+       "id": 4458,
+       "piece": "è",
+       "p": 0.0002,
+       "logit": 15.26
+      },
+      {
+       "id": 125437,
+       "piece": "òn",
+       "p": 0.0,
+       "logit": 13.597
+      },
+      {
+       "id": 11151,
+       "piece": "õ",
+       "p": 0.0,
+       "logit": 13.459
+      },
+      {
+       "id": 124516,
+       "piece": "ẻ",
+       "p": 0.0,
+       "logit": 12.622
+      },
+      {
+       "id": 23531,
+       "piece": "ì",
+       "p": 0.0,
+       "logit": 12.584
+      },
+      {
+       "id": 6,
+       "piece": "'",
+       "p": 0.0,
+       "logit": 12.257
+      }
+     ],
+     "chosen": "ò"
+    },
+    {
+     "candidates": [
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.9999,
+       "logit": 27.971
+      },
+      {
+       "id": 788,
+       "piece": "\":",
+       "p": 0.0,
+       "logit": 17.169
+      },
+      {
+       "id": 854,
+       "piece": "”",
+       "p": 0.0,
+       "logit": 16.611
+      },
+      {
+       "id": 497,
+       "piece": "\",",
+       "p": 0.0,
+       "logit": 16.355
+      },
+      {
+       "id": 6,
+       "piece": "'",
+       "p": 0.0,
+       "logit": 15.777
+      },
+      {
+       "id": 1335,
+       "piece": ",\"",
+       "p": 0.0,
+       "logit": 15.505
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.0,
+       "logit": 15.399
+      },
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.0,
+       "logit": 15.33
+      }
+     ],
+     "chosen": "\""
+    },
+    {
+     "candidates": [
+      {
+       "id": 37915,
+       "piece": " là",
+       "p": 0.3647,
+       "logit": 16.996
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.2964,
+       "logit": 16.789
+      },
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.1311,
+       "logit": 15.973
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0438,
+       "logit": 14.877
+      },
+      {
+       "id": 63478,
+       "piece": " được",
+       "p": 0.0227,
+       "logit": 14.218
+      },
+      {
+       "id": 128454,
+       "piece": " thường",
+       "p": 0.0208,
+       "logit": 14.132
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0158,
+       "logit": 13.857
+      },
+      {
+       "id": 50196,
+       "piece": " mang",
+       "p": 0.0138,
+       "logit": 13.721
+      }
+     ],
+     "chosen": " là"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.8633,
+       "logit": 18.693
+      },
+      {
+       "id": 128884,
+       "piece": " tục",
+       "p": 0.0569,
+       "logit": 15.974
+      },
+      {
+       "id": 129260,
+       "piece": " câu",
+       "p": 0.0247,
+       "logit": 15.139
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0067,
+       "logit": 13.831
+      },
+      {
+       "id": 128394,
+       "piece": " dân",
+       "p": 0.0058,
+       "logit": 13.694
+      },
+      {
+       "id": 129705,
+       "piece": " cụ",
+       "p": 0.0045,
+       "logit": 13.43
+      },
+      {
+       "id": 128607,
+       "piece": " tiếng",
+       "p": 0.0036,
+       "logit": 13.212
+      },
+      {
+       "id": 128601,
+       "piece": " bài",
+       "p": 0.0035,
+       "logit": 13.172
+      }
+     ],
+     "chosen": " một"
+    },
+    {
+     "candidates": [
+      {
+       "id": 129260,
+       "piece": " câu",
+       "p": 0.5584,
+       "logit": 16.543
+      },
+      {
+       "id": 129705,
+       "piece": " cụ",
+       "p": 0.0606,
+       "logit": 14.322
+      },
+      {
+       "id": 128884,
+       "piece": " tục",
+       "p": 0.0574,
+       "logit": 14.267
+      },
+      {
+       "id": 129659,
+       "piece": " trò",
+       "p": 0.0406,
+       "logit": 13.921
+      },
+      {
+       "id": 128601,
+       "piece": " bài",
+       "p": 0.0342,
+       "logit": 13.75
+      },
+      {
+       "id": 128394,
+       "piece": " dân",
+       "p": 0.0251,
+       "logit": 13.441
+      },
+      {
+       "id": 128338,
+       "piece": " hình",
+       "p": 0.0153,
+       "logit": 12.949
+      },
+      {
+       "id": 94576,
+       "piece": " từ",
+       "p": 0.0133,
+       "logit": 12.804
+      }
+     ],
+     "chosen": " câu"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128884,
+       "piece": " tục",
+       "p": 0.8545,
+       "logit": 17.069
+      },
+      {
+       "id": 128394,
+       "piece": " dân",
+       "p": 0.026,
+       "logit": 13.577
+      },
+      {
+       "id": 128607,
+       "piece": " tiếng",
+       "p": 0.0227,
+       "logit": 13.441
+      },
+      {
+       "id": 120162,
+       "piece": "俚",
+       "p": 0.0222,
+       "logit": 13.418
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0075,
+       "logit": 12.337
+      },
+      {
+       "id": 922,
+       "piece": " qu",
+       "p": 0.0072,
+       "logit": 12.293
+      },
+      {
+       "id": 14854,
+       "piece": " đ",
+       "p": 0.0042,
+       "logit": 11.756
+      },
+      {
+       "id": 7777,
+       "piece": " ng",
+       "p": 0.0023,
+       "logit": 11.16
+      }
+     ],
+     "chosen": " tục"
+    },
+    {
+     "candidates": [
+      {
+       "id": 133687,
+       "piece": " ngữ",
+       "p": 0.9992,
+       "logit": 22.129
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0001,
+       "logit": 12.839
+      },
+      {
+       "id": 130554,
+       "piece": " lệ",
+       "p": 0.0001,
+       "logit": 12.575
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0001,
+       "logit": 12.265
+      },
+      {
+       "id": 21646,
+       "piece": " joke",
+       "p": 0.0,
+       "logit": 11.815
+      },
+      {
+       "id": 259,
+       "piece": " t",
+       "p": 0.0,
+       "logit": 11.777
+      },
+      {
+       "id": 128431,
+       "piece": " ý",
+       "p": 0.0,
+       "logit": 11.606
+      },
+      {
+       "id": 128284,
+       "piece": " dụng",
+       "p": 0.0,
+       "logit": 11.596
+      }
+     ],
+     "chosen": " ngữ"
+    },
+    {
+     "candidates": [
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.1202,
+       "logit": 13.207
+      },
+      {
+       "id": 128324,
+       "piece": " Việt",
+       "p": 0.0962,
+       "logit": 12.985
+      },
+      {
+       "id": 17669,
+       "piece": " hay",
+       "p": 0.0901,
+       "logit": 12.92
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0828,
+       "logit": 12.835
+      },
+      {
+       "id": 128475,
+       "piece": " hoặc",
+       "p": 0.078,
+       "logit": 12.776
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0585,
+       "logit": 12.488
+      },
+      {
+       "id": 50196,
+       "piece": " mang",
+       "p": 0.0515,
+       "logit": 12.36
+      },
+      {
+       "id": 128607,
+       "piece": " tiếng",
+       "p": 0.0456,
+       "logit": 12.239
+      }
+     ],
+     "chosen": ","
+    },
+    {
+     "candidates": [
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.172,
+       "logit": 15.961
+      },
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.1643,
+       "logit": 15.915
+      },
+      {
+       "id": 128454,
+       "piece": " thường",
+       "p": 0.1174,
+       "logit": 15.579
+      },
+      {
+       "id": 129705,
+       "piece": " cụ",
+       "p": 0.0637,
+       "logit": 14.968
+      },
+      {
+       "id": 129260,
+       "piece": " câu",
+       "p": 0.0594,
+       "logit": 14.897
+      },
+      {
+       "id": 63478,
+       "piece": " được",
+       "p": 0.0328,
+       "logit": 14.304
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0299,
+       "logit": 14.21
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0292,
+       "logit": 14.189
+      }
+     ],
+     "chosen": " có"
+    },
+    {
+     "candidates": [
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.7949,
+       "logit": 19.616
+      },
+      {
+       "id": 128254,
+       "piece": " thể",
+       "p": 0.0861,
+       "logit": 17.394
+      },
+      {
+       "id": 128431,
+       "piece": " ý",
+       "p": 0.0761,
+       "logit": 17.27
+      },
+      {
+       "id": 129738,
+       "piece": " nguồn",
+       "p": 0.0068,
+       "logit": 14.858
+      },
+      {
+       "id": 128271,
+       "piece": " nhiều",
+       "p": 0.0056,
+       "logit": 14.659
+      },
+      {
+       "id": 132358,
+       "piece": " lẽ",
+       "p": 0.0055,
+       "logit": 14.641
+      },
+      {
+       "id": 130734,
+       "piece": " hà",
+       "p": 0.0021,
+       "logit": 13.675
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0019,
+       "logit": 13.6
+      }
+     ],
+     "chosen": " nghĩa"
+    },
+    {
+     "candidates": [
+      {
+       "id": 37915,
+       "piece": " là",
+       "p": 0.978,
+       "logit": 20.023
+      },
+      {
+       "id": 133549,
+       "piece": " đen",
+       "p": 0.0051,
+       "logit": 14.77
+      },
+      {
+       "id": 128640,
+       "piece": " rằng",
+       "p": 0.0028,
+       "logit": 14.174
+      },
+      {
+       "id": 128311,
+       "piece": " chính",
+       "p": 0.0017,
+       "logit": 13.659
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0015,
+       "logit": 13.56
+      },
+      {
+       "id": 25,
+       "piece": ":",
+       "p": 0.0007,
+       "logit": 12.814
+      },
+      {
+       "id": 521,
+       "piece": " ch",
+       "p": 0.0006,
+       "logit": 12.558
+      },
+      {
+       "id": 128260,
+       "piece": " như",
+       "p": 0.0005,
+       "logit": 12.535
+      }
+     ],
+     "chosen": " là"
+    },
+    {
+     "candidates": [
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.1558,
+       "logit": 15.024
+      },
+      {
+       "id": 25,
+       "piece": ":",
+       "p": 0.118,
+       "logit": 14.746
+      },
+      {
+       "id": 1447,
+       "piece": ":\n\n",
+       "p": 0.1147,
+       "logit": 14.718
+      },
+      {
+       "id": 128251,
+       "piece": " người",
+       "p": 0.0846,
+       "logit": 14.413
+      },
+      {
+       "id": 128442,
+       "piece": " ăn",
+       "p": 0.0661,
+       "logit": 14.166
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0624,
+       "logit": 14.109
+      },
+      {
+       "id": 94994,
+       "piece": " khi",
+       "p": 0.061,
+       "logit": 14.086
+      },
+      {
+       "id": 128289,
+       "piece": " việc",
+       "p": 0.0288,
+       "logit": 13.335
+      }
+     ],
+     "chosen": " \""
+    },
+    {
+     "candidates": [
+      {
+       "id": 124626,
+       "piece": "ăn",
+       "p": 0.2369,
+       "logit": 17.496
+      },
+      {
+       "id": 40225,
+       "piece": "Đ",
+       "p": 0.0661,
+       "logit": 16.219
+      },
+      {
+       "id": 133321,
+       "piece": "Ă",
+       "p": 0.0535,
+       "logit": 16.009
+      },
+      {
+       "id": 43,
+       "piece": "L",
+       "p": 0.035,
+       "logit": 15.583
+      },
+      {
+       "id": 75,
+       "piece": "l",
+       "p": 0.0324,
+       "logit": 15.505
+      },
+      {
+       "id": 968,
+       "piece": "ng",
+       "p": 0.031,
+       "logit": 15.462
+      },
+      {
+       "id": 50996,
+       "piece": "đ",
+       "p": 0.0299,
+       "logit": 15.427
+      },
+      {
+       "id": 45,
+       "piece": "N",
+       "p": 0.0273,
+       "logit": 15.333
+      }
+     ],
+     "chosen": "ăn"
+    },
+    {
+     "candidates": [
+      {
+       "id": 220,
+       "piece": " ",
+       "p": 0.6447,
+       "logit": 16.565
+      },
+      {
+       "id": 128382,
+       "piece": " gì",
+       "p": 0.037,
+       "logit": 13.706
+      },
+      {
+       "id": 58701,
+       "piece": " cá",
+       "p": 0.0185,
+       "logit": 13.013
+      },
+      {
+       "id": 128322,
+       "piece": " cơ",
+       "p": 0.017,
+       "logit": 12.928
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0163,
+       "logit": 12.886
+      },
+      {
+       "id": 521,
+       "piece": " ch",
+       "p": 0.0135,
+       "logit": 12.697
+      },
+      {
+       "id": 130069,
+       "piece": " uống",
+       "p": 0.0127,
+       "logit": 12.64
+      },
+      {
+       "id": 128913,
+       "piece": " đồ",
+       "p": 0.0127,
+       "logit": 12.637
+      }
+     ],
+     "chosen": " "
+    },
+    {
+     "candidates": [
+      {
+       "id": 124504,
+       "piece": "ốc",
+       "p": 0.999,
+       "logit": 25.15
+      },
+      {
+       "id": 132540,
+       "piece": "ớt",
+       "p": 0.0005,
+       "logit": 17.504
+      },
+      {
+       "id": 89208,
+       "piece": "ống",
+       "p": 0.0001,
+       "logit": 15.582
+      },
+      {
+       "id": 26068,
+       "piece": "ế",
+       "p": 0.0001,
+       "logit": 15.276
+      },
+      {
+       "id": 125877,
+       "piece": "óc",
+       "p": 0.0,
+       "logit": 14.9
+      },
+      {
+       "id": 27607,
+       "piece": "ố",
+       "p": 0.0,
+       "logit": 14.565
+      },
+      {
+       "id": 29341,
+       "piece": "ác",
+       "p": 0.0,
+       "logit": 14.493
+      },
+      {
+       "id": 18934,
+       "piece": "ư",
+       "p": 0.0,
+       "logit": 14.262
+      }
+     ],
+     "chosen": "ốc"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128291,
+       "piece": " thì",
+       "p": 0.2205,
+       "logit": 15.516
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.1961,
+       "logit": 15.399
+      },
+      {
+       "id": 128282,
+       "piece": " phải",
+       "p": 0.0923,
+       "logit": 14.646
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0506,
+       "logit": 14.044
+      },
+      {
+       "id": 128317,
+       "piece": " nên",
+       "p": 0.0424,
+       "logit": 13.868
+      },
+      {
+       "id": 128268,
+       "piece": " cũng",
+       "p": 0.032,
+       "logit": 13.585
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0284,
+       "logit": 13.466
+      },
+      {
+       "id": 128267,
+       "piece": " sẽ",
+       "p": 0.0209,
+       "logit": 13.158
+      }
+     ],
+     "chosen": " thì"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.3751,
+       "logit": 15.63
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0841,
+       "logit": 14.135
+      },
+      {
+       "id": 128282,
+       "piece": " phải",
+       "p": 0.0686,
+       "logit": 13.931
+      },
+      {
+       "id": 134214,
+       "piece": " miệng",
+       "p": 0.032,
+       "logit": 13.168
+      },
+      {
+       "id": 128317,
+       "piece": " nên",
+       "p": 0.0264,
+       "logit": 12.975
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0228,
+       "logit": 12.831
+      },
+      {
+       "id": 128345,
+       "piece": " biết",
+       "p": 0.0226,
+       "logit": 12.822
+      },
+      {
+       "id": 128454,
+       "piece": " thường",
+       "p": 0.0173,
+       "logit": 12.553
+      }
+     ],
+     "chosen": " nói"
+    },
+    {
+     "candidates": [
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.807,
+       "logit": 17.094
+      },
+      {
+       "id": 128271,
+       "piece": " nhiều",
+       "p": 0.0167,
+       "logit": 13.214
+      },
+      {
+       "id": 128963,
+       "piece": " chuyện",
+       "p": 0.0142,
+       "logit": 13.055
+      },
+      {
+       "id": 326,
+       "piece": " l",
+       "p": 0.0095,
+       "logit": 12.656
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0089,
+       "logit": 12.584
+      },
+      {
+       "id": 128814,
+       "piece": " lời",
+       "p": 0.0064,
+       "logit": 12.258
+      },
+      {
+       "id": 129260,
+       "piece": " câu",
+       "p": 0.006,
+       "logit": 12.195
+      },
+      {
+       "id": 128869,
+       "piece": " thật",
+       "p": 0.005,
+       "logit": 12.015
+      }
+     ],
+     "chosen": " m"
+    },
+    {
+     "candidates": [
+      {
+       "id": 22190,
+       "piece": "ò",
+       "p": 0.9899,
+       "logit": 23.14
+      },
+      {
+       "id": 125437,
+       "piece": "òn",
+       "p": 0.0044,
+       "logit": 17.722
+      },
+      {
+       "id": 4458,
+       "piece": "è",
+       "p": 0.0017,
+       "logit": 16.744
+      },
+      {
+       "id": 85142,
+       "piece": "ỏ",
+       "p": 0.0015,
+       "logit": 16.629
+      },
+      {
+       "id": 70680,
+       "piece": "ồ",
+       "p": 0.0008,
+       "logit": 15.973
+      },
+      {
+       "id": 11151,
+       "piece": "õ",
+       "p": 0.0005,
+       "logit": 15.626
+      },
+      {
+       "id": 79823,
+       "piece": "ọn",
+       "p": 0.0002,
+       "logit": 14.772
+      },
+      {
+       "id": 41603,
+       "piece": "ọ",
+       "p": 0.0002,
+       "logit": 14.733
+      }
+     ],
+     "chosen": "ò"
+    },
+    {
+     "candidates": [
+      {
+       "id": 3263,
+       "piece": "\".",
+       "p": 0.3881,
+       "logit": 18.743
+      },
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.3155,
+       "logit": 18.536
+      },
+      {
+       "id": 320,
+       "piece": " (",
+       "p": 0.0893,
+       "logit": 17.273
+      },
+      {
+       "id": 497,
+       "piece": "\",",
+       "p": 0.0551,
+       "logit": 16.79
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.0456,
+       "logit": 16.602
+      },
+      {
+       "id": 1189,
+       "piece": ".\"",
+       "p": 0.0319,
+       "logit": 16.244
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0132,
+       "logit": 15.362
+      },
+      {
+       "id": 76,
+       "piece": "m",
+       "p": 0.0092,
+       "logit": 15.0
+      }
+     ],
+     "chosen": "\"."
+    },
+    {
+     "candidates": [
+      {
+       "id": 151645,
+       "piece": "<|im_end|>",
+       "p": 0.5002,
+       "logit": 14.478
+      },
+      {
+       "id": 130244,
+       "piece": " Đây",
+       "p": 0.0749,
+       "logit": 12.579
+      },
+      {
+       "id": 1163,
+       "piece": " Tr",
+       "p": 0.0729,
+       "logit": 12.553
+      },
+      {
+       "id": 350,
+       "piece": " T",
+       "p": 0.0422,
+       "logit": 12.006
+      },
+      {
+       "id": 356,
+       "piece": " C",
+       "p": 0.0188,
+       "logit": 11.198
+      },
+      {
+       "id": 99652,
+       "piece": "它",
+       "p": 0.0164,
+       "logit": 11.062
+      },
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.0151,
+       "logit": 10.977
+      },
+      {
+       "id": 131031,
+       "piece": " Nó",
+       "p": 0.013,
+       "logit": 10.831
+      }
+     ],
+     "chosen": "<|im_end|>"
+    }
+   ],
+   "greedy": "Câu \"Ăn ốc nói mò\" là một câu tục ngữ, có nghĩa là \"ăn ốc thì nói mò\".",
+   "samples": {
+    "0.7": [
+     "Câu \"Ăn ốc nói mò\" nghĩa là người ăn ốc thường miệng nói nhiều, không biết im lặng.",
+     "\"Câu 'Ăn ốc nói mò' nghĩa là ăn ốc thì nói không được, chỉ nên ăn vì mục đích thực phẩm.\"",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ, cụ thể có nghĩa là:\n\nNgười ta nên biết kiểm soát bản thân, không nên ăn những thứ không cần thiết để tránh gây ra hậu quả không mong muốn.",
+     "Câu \"Ăn ốc nói mò\" là một câu tục ngữ nói về sự thông minh, khéo léo của những người ăn ốc. OnTriggerEnter",
+     "Câu \"Ăn ốc nói mò\" có nghĩa là ăn ốc nói \"mò\" hoặc \"mò\" là tiếng ốc.",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ Việt Nam, nghĩa là nói năng khéo léo, trang nghiêm.",
+     "Câu \"Ăn ốc nói mò\" có thể hiểu là:\n\n- \"Ăn ốc\" có nghĩa là ăn thực phẩm.\n- \"Mò\" có thể là tiếng ốc hoặc một động tác.\n\nDo đó, câu nói có thể có nghĩa là \"Đói,",
+     "Câu \"Ăn ốc nói mò\" nghĩa là ăn ốc nói \"mò\", có nghĩa là ăn ốc nói không nói hay không nói rõ.",
+     "Câu \"Ăn ốc nói mò\" nghĩa là ăn ốc thì nói mò (tức là miệng thối).",
+     "Câu \"Ăn ốc nói mò\" nghĩa là: \"Nói mò là ăn ốc\".",
+     "Câu \"Ăn ốc nói mò\" là một câu tục ngữ mang ý nghĩa khuyên nhủ về thái độ làm việc, học tập và sống. Nói chung, đây là một khẩu hiệu về sự cố gắng, không dễ dàng và không ngừng cải thiện.",
+     "Câu \"Ăn ốc nói mò\" có nghĩa là muốn nói chuyện hoặc giải quyết vấn đề một cách trực tiếp và nhanh chóng.",
+     "Câu \"Ăn ốc nói mò\" có nghĩa là ăn ốc thì thường nói \"mò\", tức mở miệng mà ăn.",
+     "\"Câu 'Ăn ốc nói mò' nghĩa là ăn ốc thì miệng lại mở to. \"",
+     "Câu \"Ăn ốc nói mò\" có thể có nhiều nghĩa khác nhau tùy thuộc vào ngữ cảnh, nhưng một khái niệm phổ biến là: \"Đối với người nghèo, ăn ốc có thể có nghĩa là làm giàu nhanh chóng bằng cách chuyển đổi ",
+     "Đây là một câu tục ngữ, nghĩa là: \"Ăn ốc không nói mò\", có thể dịch sang tiếng Việt là: \"Ai ăn ốc cũng nên nói mò\".",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ, câu nói tục tĩu Việt Nam. \"Mò\" có nghĩa là nói (mò là tiếng H'Mông, một di sản văn hóa dân tộc thiểu số của Việt Nam). Câu nói này thể hiện",
+     "Câu \"Ăn ốc nói mò\" được hiểu là ăn gì thì nói gì, hoặc nói theo cách khác là ăn gì thì trả lời gì.",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ, có nghĩa là ăn ốc nên nói mò (tức là nói suồng sáo, trang dật hoặc nói láo).",
+     "\"Nghĩa là ăn ốc nói mò\" - câu này có thể là một trò chơi hoặc câu đố."
+    ],
+    "1.0": [
+     "\"Bắc ốc ăn vào có ở thì nói mò.\" \n\nMọi người nói như vậy để nhắc nhở người khác khi Bắc ốc về nhà ăn ốc, không lấy ra từ cái dưới đất như thế nào để suy thời mà ăn. Đây là thói quen của Bắc",
+     "\"Câu 'Ăn ốc nói mò' nghĩa là ăn ốc thì皋鴳(người bình dân hay thú lần lữa) thích nói, chỉ đơn giản là thích nói mà thôi, không có ý nghĩa tích cực.\"",
+     "\"Ăn ỏi nói mò\" nghĩa là nói tất cả, nói tối đa, kể toàn bộ.",
+     "Câu \"Ăn ốc nói mò\" là một cái joke hay tục ngữ nói về một người uống rượu quá nhiều, chỉ biết giả vờ nói dối hoặc nói những câu tùy tiện với người khác. Thực ra, họ đang say.",
+     "\"Cảm ơn bạn đã chỉ dắt những người bạn già đi\"",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ thể hiện sự chăm chỉ, cố gắng không ngừng nghỉ.",
+     "Câu \"Ăn ốc nói mò\" có thể hiểu là một sự đùa hoặc hài hước, thể hiện sự tò mò hoặc sửa chữa gần gũi bằng cách lạc quan.",
+     "Câu \"Ăn ốc nói mò\" nghĩa là nghe người nói có vẻ ngoài rất khéo léo nhưng trong bụng có thể thật sự vô học hoặc có ý kiến trái chiều nhiều.",
+     "Câu \"Ăn ốc nói mò\" nghĩa là ăn ốc thì nhớ lâu.",
+     "Câu \"Ăn ốc nói mò\" nghĩa là: \"Nói cửa miệng\". Đây là biểu ngữ tục ngữ nói về sự tỉnh táo và không tham lam lời nói ngọt ngào, chỉ nên nói thì hiền, không nên lợi dụng.",
+     "Câu \"Ăn ốc nói mò\" là một hình thức ngắn gọn dùng để nói \"vì mò ăn ốc\". Trong ngữ cảnh này, nói mò nghĩa là hành động đi tìm, chơi để ăn ốc.",
+     "Câu \" ăn ốc nói mò\" là một câu tục ngữ sử dụng trong các bài giảng và trong dịch thuật để giới thiệu một phép⽤ cảm quan cao. Cụ thể, nó có nghĩa là ăn ốc (cá chép) nên nói mò (th",
+     "\"Câu 'ăn ốc nói mò' nghĩa là ăn ốc thì quên việc, không nhớ.\"",
+     "\"Cười như ác mọt ăn ốc\" là một hình thức kể chuyện thường thấy trong văn học Việt Nam, thuật ngữ \"mò\" còn được dùng để nói về sự say sưa, hồi hộp của kẻ ăn ốc. Khi biểu đạt ý nghĩa này, an",
+     "Câu \"Ăn ốc nói mò\" có thể có nhiều nghĩa khác nhau tùy thuộc vào ngữ cảnh, nhưng một khái niệm gần gũi thường được hiểu là:\n\n- Liên quan đến việc tìm hiểu hoặc giải trình vấn đề một cách sâu sắc.\n\nVí dụ",
+     "Đây là một câu tục ngữ phổ biến có ý nói về quyết tâm tìm ra mò lại với công việc.",
+     "\" ăn ốc nói mò\" là một tục ngữ mang ý nghĩa ngụ ý chỉ người nói năng nông cạn, thiếu tình cảm.quila",
+     "Câu \"Ăn ốc nói mò\" được hiểu là câu tục ngữ, thường được sử dụng làm khẩu hiệu, lời khuyên cho việc sống và làm việc hiệu quả. Gọi là \"Ăn ốc nói mò\" vì ốc rất nhút nhát, thường",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ diễn đạt sự say mê, đắm chìm trong vi非loại 未知的信息中, thường là đạt được vấn đề mà mình rất quan tâm hoặc thích hợp.",
+     "\"Nghĩa là ăn ốc nói mà đắng.\""
+    ]
+   }
+  },
+  "co-so-tay": {
+   "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nSổ tay tục ngữ:\n- Mò kim đáy bể: tìm một thứ rất khó tìm.\n- Ăn ốc nói mò: nói không có căn cứ, đoán bừa.\n\nCâu \"Ăn ốc nói mò\" nghĩa là gì? Trả lời ngắn.<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_tokens": 92,
+   "steps": [
+    {
+     "candidates": [
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.5364,
+       "logit": 20.091
+      },
+      {
+       "id": 40225,
+       "piece": "Đ",
+       "p": 0.1229,
+       "logit": 18.618
+      },
+      {
+       "id": 34,
+       "piece": "C",
+       "p": 0.0623,
+       "logit": 17.938
+      },
+      {
+       "id": 46316,
+       "piece": "\"C",
+       "p": 0.035,
+       "logit": 17.36
+      },
+      {
+       "id": 20897,
+       "piece": "Ng",
+       "p": 0.0288,
+       "logit": 17.167
+      },
+      {
+       "id": 133321,
+       "piece": "Ă",
+       "p": 0.028,
+       "logit": 17.138
+      },
+      {
+       "id": 45,
+       "piece": "N",
+       "p": 0.0278,
+       "logit": 17.132
+      },
+      {
+       "id": 73527,
+       "piece": "\"M",
+       "p": 0.0272,
+       "logit": 17.11
+      }
+     ],
+     "chosen": "\""
+    },
+    {
+     "candidates": [
+      {
+       "id": 133321,
+       "piece": "Ă",
+       "p": 0.9944,
+       "logit": 23.48
+      },
+      {
+       "id": 124626,
+       "piece": "ăn",
+       "p": 0.0036,
+       "logit": 17.854
+      },
+      {
+       "id": 128442,
+       "piece": " ăn",
+       "p": 0.0009,
+       "logit": 16.487
+      },
+      {
+       "id": 20897,
+       "piece": "Ng",
+       "p": 0.0002,
+       "logit": 14.851
+      },
+      {
+       "id": 32795,
+       "piece": "Â",
+       "p": 0.0001,
+       "logit": 14.639
+      },
+      {
+       "id": 40225,
+       "piece": "Đ",
+       "p": 0.0001,
+       "logit": 14.58
+      },
+      {
+       "id": 145338,
+       "piece": "Ā",
+       "p": 0.0001,
+       "logit": 14.359
+      },
+      {
+       "id": 9843,
+       "piece": " �",
+       "p": 0.0001,
+       "logit": 14.349
+      }
+     ],
+     "chosen": "Ă"
+    },
+    {
+     "candidates": [
+      {
+       "id": 77,
+       "piece": "n",
+       "p": 0.9998,
+       "logit": 25.027
+      },
+      {
+       "id": 968,
+       "piece": "ng",
+       "p": 0.0001,
+       "logit": 15.404
+      },
+      {
+       "id": 76,
+       "piece": "m",
+       "p": 0.0,
+       "logit": 14.667
+      },
+      {
+       "id": 7370,
+       "piece": "nn",
+       "p": 0.0,
+       "logit": 14.279
+      },
+      {
+       "id": 45,
+       "piece": "N",
+       "p": 0.0,
+       "logit": 14.045
+      },
+      {
+       "id": 43786,
+       "piece": "'n",
+       "p": 0.0,
+       "logit": 13.366
+      },
+      {
+       "id": 86749,
+       "piece": "nP",
+       "p": 0.0,
+       "logit": 13.349
+      },
+      {
+       "id": 2108,
+       "piece": "н",
+       "p": 0.0,
+       "logit": 13.068
+      }
+     ],
+     "chosen": "n"
+    },
+    {
+     "candidates": [
+      {
+       "id": 220,
+       "piece": " ",
+       "p": 0.9999,
+       "logit": 23.603
+      },
+      {
+       "id": 124504,
+       "piece": "ốc",
+       "p": 0.0,
+       "logit": 13.484
+      },
+      {
+       "id": 7777,
+       "piece": " ng",
+       "p": 0.0,
+       "logit": 12.656
+      },
+      {
+       "id": 293,
+       "piece": " b",
+       "p": 0.0,
+       "logit": 11.545
+      },
+      {
+       "id": 14845,
+       "piece": " ao",
+       "p": 0.0,
+       "logit": 11.109
+      },
+      {
+       "id": 308,
+       "piece": " n",
+       "p": 0.0,
+       "logit": 11.058
+      },
+      {
+       "id": 58701,
+       "piece": " cá",
+       "p": 0.0,
+       "logit": 10.917
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0,
+       "logit": 10.876
+      }
+     ],
+     "chosen": " "
+    },
+    {
+     "candidates": [
+      {
+       "id": 124504,
+       "piece": "ốc",
+       "p": 0.9996,
+       "logit": 26.804
+      },
+      {
+       "id": 125877,
+       "piece": "óc",
+       "p": 0.0002,
+       "logit": 18.454
+      },
+      {
+       "id": 29341,
+       "piece": "ác",
+       "p": 0.0001,
+       "logit": 17.17
+      },
+      {
+       "id": 27607,
+       "piece": "ố",
+       "p": 0.0,
+       "logit": 16.364
+      },
+      {
+       "id": 135211,
+       "piece": "Ố",
+       "p": 0.0,
+       "logit": 15.468
+      },
+      {
+       "id": 132540,
+       "piece": "ớt",
+       "p": 0.0,
+       "logit": 14.686
+      },
+      {
+       "id": 41603,
+       "piece": "ọ",
+       "p": 0.0,
+       "logit": 14.078
+      },
+      {
+       "id": 38715,
+       "piece": "ơ",
+       "p": 0.0,
+       "logit": 13.6
+      }
+     ],
+     "chosen": "ốc"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.9985,
+       "logit": 22.051
+      },
+      {
+       "id": 1977,
+       "piece": " say",
+       "p": 0.0003,
+       "logit": 14.057
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0002,
+       "logit": 13.633
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0002,
+       "logit": 13.501
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.0001,
+       "logit": 12.739
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.0,
+       "logit": 12.058
+      },
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.0,
+       "logit": 11.819
+      },
+      {
+       "id": 220,
+       "piece": " ",
+       "p": 0.0,
+       "logit": 11.318
+      }
+     ],
+     "chosen": " nói"
+    },
+    {
+     "candidates": [
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.9997,
+       "logit": 23.365
+      },
+      {
+       "id": 220,
+       "piece": " ",
+       "p": 0.0002,
+       "logit": 14.633
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0,
+       "logit": 12.277
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.0,
+       "logit": 11.229
+      },
+      {
+       "id": 134796,
+       "piece": " mơ",
+       "p": 0.0,
+       "logit": 11.206
+      },
+      {
+       "id": 7777,
+       "piece": " ng",
+       "p": 0.0,
+       "logit": 11.167
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0,
+       "logit": 11.1
+      },
+      {
+       "id": 293,
+       "piece": " b",
+       "p": 0.0,
+       "logit": 11.005
+      }
+     ],
+     "chosen": " m"
+    },
+    {
+     "candidates": [
+      {
+       "id": 22190,
+       "piece": "ò",
+       "p": 0.9999,
+       "logit": 25.114
+      },
+      {
+       "id": 85142,
+       "piece": "ỏ",
+       "p": 0.0,
+       "logit": 14.764
+      },
+      {
+       "id": 4458,
+       "piece": "è",
+       "p": 0.0,
+       "logit": 13.683
+      },
+      {
+       "id": 6161,
+       "piece": "ho",
+       "p": 0.0,
+       "logit": 13.309
+      },
+      {
+       "id": 11151,
+       "piece": "õ",
+       "p": 0.0,
+       "logit": 13.176
+      },
+      {
+       "id": 9574,
+       "piece": "ô",
+       "p": 0.0,
+       "logit": 13.094
+      },
+      {
+       "id": 6,
+       "piece": "'",
+       "p": 0.0,
+       "logit": 12.645
+      },
+      {
+       "id": 24015,
+       "piece": "ông",
+       "p": 0.0,
+       "logit": 12.45
+      }
+     ],
+     "chosen": "ò"
+    },
+    {
+     "candidates": [
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.9998,
+       "logit": 27.949
+      },
+      {
+       "id": 788,
+       "piece": "\":",
+       "p": 0.0001,
+       "logit": 18.586
+      },
+      {
+       "id": 497,
+       "piece": "\",",
+       "p": 0.0,
+       "logit": 17.21
+      },
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.0,
+       "logit": 16.793
+      },
+      {
+       "id": 6,
+       "piece": "'",
+       "p": 0.0,
+       "logit": 16.306
+      },
+      {
+       "id": 854,
+       "piece": "”",
+       "p": 0.0,
+       "logit": 15.772
+      },
+      {
+       "id": 37915,
+       "piece": " là",
+       "p": 0.0,
+       "logit": 15.441
+      },
+      {
+       "id": 1335,
+       "piece": ",\"",
+       "p": 0.0,
+       "logit": 15.209
+      }
+     ],
+     "chosen": "\""
+    },
+    {
+     "candidates": [
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.4367,
+       "logit": 16.586
+      },
+      {
+       "id": 37915,
+       "piece": " là",
+       "p": 0.1957,
+       "logit": 15.783
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.1372,
+       "logit": 15.428
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.075,
+       "logit": 14.823
+      },
+      {
+       "id": 128454,
+       "piece": " thường",
+       "p": 0.0183,
+       "logit": 13.416
+      },
+      {
+       "id": 63478,
+       "piece": " được",
+       "p": 0.0104,
+       "logit": 12.85
+      },
+      {
+       "id": 50196,
+       "piece": " mang",
+       "p": 0.0099,
+       "logit": 12.8
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0081,
+       "logit": 12.6
+      }
+     ],
+     "chosen": " nghĩa"
+    },
+    {
+     "candidates": [
+      {
+       "id": 37915,
+       "piece": " là",
+       "p": 0.9978,
+       "logit": 22.394
+      },
+      {
+       "id": 133549,
+       "piece": " đen",
+       "p": 0.0006,
+       "logit": 14.981
+      },
+      {
+       "id": 128311,
+       "piece": " chính",
+       "p": 0.0006,
+       "logit": 14.906
+      },
+      {
+       "id": 129590,
+       "piece": " bóng",
+       "p": 0.0001,
+       "logit": 13.197
+      },
+      {
+       "id": 98127,
+       "piece": " chỉ",
+       "p": 0.0001,
+       "logit": 12.949
+      },
+      {
+       "id": 129509,
+       "piece": " tương",
+       "p": 0.0001,
+       "logit": 12.796
+      },
+      {
+       "id": 128260,
+       "piece": " như",
+       "p": 0.0,
+       "logit": 12.308
+      },
+      {
+       "id": 128354,
+       "piece": " khác",
+       "p": 0.0,
+       "logit": 12.157
+      }
+     ],
+     "chosen": " là"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.6663,
+       "logit": 16.576
+      },
+      {
+       "id": 128251,
+       "piece": " người",
+       "p": 0.0598,
+       "logit": 14.166
+      },
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.0298,
+       "logit": 13.469
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0247,
+       "logit": 13.282
+      },
+      {
+       "id": 128442,
+       "piece": " ăn",
+       "p": 0.0214,
+       "logit": 13.137
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0143,
+       "logit": 12.735
+      },
+      {
+       "id": 128289,
+       "piece": " việc",
+       "p": 0.0109,
+       "logit": 12.46
+      },
+      {
+       "id": 128348,
+       "piece": " đang",
+       "p": 0.0079,
+       "logit": 12.139
+      }
+     ],
+     "chosen": " nói"
+    },
+    {
+     "candidates": [
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.7345,
+       "logit": 16.617
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0473,
+       "logit": 13.875
+      },
+      {
+       "id": 128253,
+       "piece": " những",
+       "p": 0.0237,
+       "logit": 13.185
+      },
+      {
+       "id": 294,
+       "piece": " d",
+       "p": 0.0229,
+       "logit": 13.148
+      },
+      {
+       "id": 293,
+       "piece": " b",
+       "p": 0.0113,
+       "logit": 12.442
+      },
+      {
+       "id": 128867,
+       "piece": " vô",
+       "p": 0.0074,
+       "logit": 12.023
+      },
+      {
+       "id": 326,
+       "piece": " l",
+       "p": 0.0074,
+       "logit": 12.018
+      },
+      {
+       "id": 14854,
+       "piece": " đ",
+       "p": 0.0062,
+       "logit": 11.842
+      }
+     ],
+     "chosen": " không"
+    },
+    {
+     "candidates": [
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.8504,
+       "logit": 19.105
+      },
+      {
+       "id": 129209,
+       "piece": " căn",
+       "p": 0.0452,
+       "logit": 16.17
+      },
+      {
+       "id": 130052,
+       "piece": " chắc",
+       "p": 0.0274,
+       "logit": 15.669
+      },
+      {
+       "id": 128311,
+       "piece": " chính",
+       "p": 0.0079,
+       "logit": 14.427
+      },
+      {
+       "id": 129315,
+       "piece": " đúng",
+       "p": 0.0077,
+       "logit": 14.4
+      },
+      {
+       "id": 129398,
+       "piece": " rõ",
+       "p": 0.0062,
+       "logit": 14.18
+      },
+      {
+       "id": 128345,
+       "piece": " biết",
+       "p": 0.0039,
+       "logit": 13.727
+      },
+      {
+       "id": 24790,
+       "piece": " tin",
+       "p": 0.0034,
+       "logit": 13.574
+      }
+     ],
+     "chosen": " có"
+    },
+    {
+     "candidates": [
+      {
+       "id": 129209,
+       "piece": " căn",
+       "p": 0.9408,
+       "logit": 20.225
+      },
+      {
+       "id": 128322,
+       "piece": " cơ",
+       "p": 0.0254,
+       "logit": 16.614
+      },
+      {
+       "id": 128411,
+       "piece": " bằng",
+       "p": 0.0237,
+       "logit": 16.542
+      },
+      {
+       "id": 128356,
+       "piece": " lý",
+       "p": 0.001,
+       "logit": 13.424
+      },
+      {
+       "id": 129260,
+       "piece": " câu",
+       "p": 0.0009,
+       "logit": 13.326
+      },
+      {
+       "id": 128977,
+       "piece": " chứng",
+       "p": 0.0008,
+       "logit": 13.114
+      },
+      {
+       "id": 128382,
+       "piece": " gì",
+       "p": 0.0005,
+       "logit": 12.6
+      },
+      {
+       "id": 128277,
+       "piece": " sự",
+       "p": 0.0005,
+       "logit": 12.586
+      }
+     ],
+     "chosen": " căn"
+    },
+    {
+     "candidates": [
+      {
+       "id": 126500,
+       "piece": " cứ",
+       "p": 0.9996,
+       "logit": 24.482
+      },
+      {
+       "id": 128450,
+       "piece": " bản",
+       "p": 0.0004,
+       "logit": 16.57
+      },
+      {
+       "id": 272,
+       "piece": " c",
+       "p": 0.0,
+       "logit": 13.944
+      },
+      {
+       "id": 3118,
+       "piece": " based",
+       "p": 0.0,
+       "logit": 12.95
+      },
+      {
+       "id": 128322,
+       "piece": " cơ",
+       "p": 0.0,
+       "logit": 11.846
+      },
+      {
+       "id": 128453,
+       "piece": " bệnh",
+       "p": 0.0,
+       "logit": 11.521
+      },
+      {
+       "id": 128582,
+       "piece": " đều",
+       "p": 0.0,
+       "logit": 11.414
+      },
+      {
+       "id": 132314,
+       "piece": " chỉnh",
+       "p": 0.0,
+       "logit": 11.344
+      }
+     ],
+     "chosen": " cứ"
+    },
+    {
+     "candidates": [
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.9764,
+       "logit": 22.304
+      },
+      {
+       "id": 128475,
+       "piece": " hoặc",
+       "p": 0.0186,
+       "logit": 18.342
+      },
+      {
+       "id": 13,
+       "piece": ".",
+       "p": 0.0009,
+       "logit": 15.349
+      },
+      {
+       "id": 26,
+       "piece": ";",
+       "p": 0.0006,
+       "logit": 14.972
+      },
+      {
+       "id": 17669,
+       "piece": " hay",
+       "p": 0.0006,
+       "logit": 14.949
+      },
+      {
+       "id": 47742,
+       "piece": " và",
+       "p": 0.0005,
+       "logit": 14.782
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0004,
+       "logit": 14.608
+      },
+      {
+       "id": 135584,
+       "piece": " vững",
+       "p": 0.0002,
+       "logit": 13.991
+      }
+     ],
+     "chosen": ","
+    },
+    {
+     "candidates": [
+      {
+       "id": 136149,
+       "piece": " đoán",
+       "p": 0.5738,
+       "logit": 16.564
+      },
+      {
+       "id": 126258,
+       "piece": " dự",
+       "p": 0.1888,
+       "logit": 15.453
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0532,
+       "logit": 14.187
+      },
+      {
+       "id": 14854,
+       "piece": " đ",
+       "p": 0.0326,
+       "logit": 13.697
+      },
+      {
+       "id": 98127,
+       "piece": " chỉ",
+       "p": 0.0204,
+       "logit": 13.226
+      },
+      {
+       "id": 109736,
+       "piece": "猜测",
+       "p": 0.0131,
+       "logit": 12.788
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0111,
+       "logit": 12.62
+      },
+      {
+       "id": 126359,
+       "piece": " giả",
+       "p": 0.0051,
+       "logit": 11.842
+      }
+     ],
+     "chosen": " đoán"
+    },
+    {
+     "candidates": [
+      {
+       "id": 293,
+       "piece": " b",
+       "p": 0.8679,
+       "logit": 17.206
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.031,
+       "logit": 13.873
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0077,
+       "logit": 12.478
+      },
+      {
+       "id": 521,
+       "piece": " ch",
+       "p": 0.007,
+       "logit": 12.39
+      },
+      {
+       "id": 305,
+       "piece": " h",
+       "p": 0.0044,
+       "logit": 11.92
+      },
+      {
+       "id": 856,
+       "piece": " x",
+       "p": 0.0042,
+       "logit": 11.881
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0034,
+       "logit": 11.664
+      },
+      {
+       "id": 128867,
+       "piece": " vô",
+       "p": 0.0025,
+       "logit": 11.346
+      }
+     ],
+     "chosen": " b"
+    },
+    {
+     "candidates": [
+      {
+       "id": 125528,
+       "piece": "ừa",
+       "p": 0.9989,
+       "logit": 23.691
+      },
+      {
+       "id": 125474,
+       "piece": "ậy",
+       "p": 0.0004,
+       "logit": 15.777
+      },
+      {
+       "id": 14926,
+       "piece": "ù",
+       "p": 0.0001,
+       "logit": 14.581
+      },
+      {
+       "id": 88477,
+       "piece": "éo",
+       "p": 0.0001,
+       "logit": 14.148
+      },
+      {
+       "id": 124692,
+       "piece": "âu",
+       "p": 0.0001,
+       "logit": 14.018
+      },
+      {
+       "id": 20229,
+       "piece": "ạ",
+       "p": 0.0001,
+       "logit": 13.87
+      },
+      {
+       "id": 125134,
+       "piece": "ỏi",
+       "p": 0.0,
+       "logit": 13.777
+      },
+      {
+       "id": 126340,
+       "piece": "ịa",
+       "p": 0.0,
+       "logit": 13.675
+      }
+     ],
+     "chosen": "ừa"
+    },
+    {
+     "candidates": [
+      {
+       "id": 13,
+       "piece": ".",
+       "p": 0.8735,
+       "logit": 19.764
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.0777,
+       "logit": 17.345
+      },
+      {
+       "id": 128475,
+       "piece": " hoặc",
+       "p": 0.0376,
+       "logit": 16.618
+      },
+      {
+       "id": 320,
+       "piece": " (",
+       "p": 0.0023,
+       "logit": 13.841
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0009,
+       "logit": 12.854
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0008,
+       "logit": 12.816
+      },
+      {
+       "id": 17669,
+       "piece": " hay",
+       "p": 0.0007,
+       "logit": 12.674
+      },
+      {
+       "id": 476,
+       "piece": " or",
+       "p": 0.0006,
+       "logit": 12.51
+      }
+     ],
+     "chosen": "."
+    },
+    {
+     "candidates": [
+      {
+       "id": 151645,
+       "piece": "<|im_end|>",
+       "p": 0.9663,
+       "logit": 17.802
+      },
+      {
+       "id": 130244,
+       "piece": " Đây",
+       "p": 0.0174,
+       "logit": 13.783
+      },
+      {
+       "id": 1163,
+       "piece": " Tr",
+       "p": 0.0025,
+       "logit": 11.86
+      },
+      {
+       "id": 350,
+       "piece": " T",
+       "p": 0.0008,
+       "logit": 10.714
+      },
+      {
+       "id": 356,
+       "piece": " C",
+       "p": 0.0008,
+       "logit": 10.713
+      },
+      {
+       "id": 910,
+       "piece": " Ch",
+       "p": 0.0004,
+       "logit": 10.019
+      },
+      {
+       "id": 131031,
+       "piece": " Nó",
+       "p": 0.0004,
+       "logit": 10.003
+      },
+      {
+       "id": 386,
+       "piece": " M",
+       "p": 0.0004,
+       "logit": 9.946
+      }
+     ],
+     "chosen": "<|im_end|>"
+    }
+   ],
+   "greedy": "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, đoán bừa.",
+   "samples": {
+    "0.7": [
+     "\"Ăn ốc nói mò\" là một câu tục ngữ nói về việc một người đưa ra suy đoán hoặc dự đoán không có cơ sở thực tế, giống như ăn ốc mà không biết vị như thế nào.",
+     "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, đoán bừa.",
+     "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, đoán bừa.",
+     "\"Ăn ốc nói mò\" là tục ngữ dân gian ám chỉ nói không có căn cứ, dựa vào suy đoán mà không cần thiết, hoặc là những lời nói mâu thuẫn.",
+     "Đây là một câu tục ngữ để chỉ những người không biết rõ hoặc không chắc chắn về một vấn đề, thường có lỗi khi đưa ra suy đoán hoặc lời khuyên.",
+     "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, dựa vào thứ nhất không thể tin được.",
+     "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, đoán bừa.",
+     "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, đoán bừa.",
+     "\"Ăn ốc nói mò\" nghĩa là người nói không có căn cứ, đưa ra suy đoán không đúng.",
+     "Điều tra, khảo sát không chính xác.",
+     "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, đoán bừa.",
+     "Đoạn \"Ăn ốc nói mò\" có nghĩa là nói không có căn cứ, đoán bừa. Đây là một câu tục ngữ nói về việc không nên tin tưởng vào những thông tin không có cơ sở khoa học hoặc không được kiểm chứng.",
+     "\"Ăn ốc nói mò\" có nghĩa là nói không có căn cứ, đoán bừa.",
+     "\"Ăn ốc nói mò\" là một tục ngữ nói về việc dựa vào những thông tin không chính xác hoặc không có căn cứ để đưa ra suy đoán.",
+     "\"Ăn ốc nói mò\" nghĩa là nói hoặc viết không có căn cứ, dựa vào suy đoán.",
+     "Đây là một câu tục ngữ, nghĩa là nói không có căn cứ, đoán bừa.",
+     "\"Ăn ốc nói mò\" nghĩa là nói một cách thiếu căn cứ, chỉ có dựa vào những thông tin không chính xác hoặc không đáng tin cậy.",
+     "Ăn ốc nói mò nghĩa là nói không có căn cứ, đoán bừa.",
+     "\"Ăn ốc nói mò\" trong tục ngữ thường được hiểu là nói không có căn cứ, đoán bừa.",
+     "\"Nói mò\" trong câu này có nghĩa là nói không có căn cứ, dự đoán mà không có bằng chứng."
+    ],
+    "1.0": [
+     "\"Bạn không có bằng chứng gì ở đây. Bạn nói mất thôi.\"",
+     "Đóng cửa miệng.",
+     "\"Ăn ỏi nói mò\" nghĩa là nói không có căn cứ, không có bằng chứng, chỉ dựa vào cảm xúc hoặc thiếu hiểu biết.",
+     "\"Ăn ốc nói mò\" là tục ngữ dân gian ám chỉ nói không căn cứ, dựa trên cảm tính thay vì sự thật or dựa trên những thông tin sống từ người khác.",
+     "Đây là một câu tục ngữ để khen ngợi con người có kiến thức sâu rộng, có trái tim tròn am hiểu lịch sử, văn hóa, nghệ thuật của dân tộc Việt.",
+     "\"Ăn ốc nói mò\" nghĩa là nghe lời người khác có thể không chính xác hoặc không đảm bảo.",
+     "Ngụ ý là đừng tin lời giả tạo, không nên dẫn đến hậu quả không tốt.",
+     "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, đoán bừa.",
+     "\"Ăn ốc nói mò\" có nghĩa là nói lảm nhảm, không thèm thought thấu vấn đề mà chỉ lo ăn uống.",
+     "Điều tra, khảo sát không chính xác.",
+     "\"Ăn ốc nói mò\" nghĩa là nói không có căn cứ, dựa vào não me hoặc đoán không biết thực tại điều gì.",
+     "Đoạn \"Ăn ốc nói mò\" có nghĩa là sử dụng suy đoán, dựa trên cảm giác hay tư duy mà không có căn cứ vững chắc.",
+     "\"Câu 'Ăn ốc nói mò' nghĩa là nói không căn cứ, đoán bừa.\"",
+     "\"Là nói vô căn cứ, bố silicon\".",
+     "Một người nói về chủ đề mà họ không đủ thông tin để có câu trả lời xác đáng.",
+     "Đồng ý với nó, nghĩa là nói phải căn cứ trên thực tế, không mò mẩn.",
+     "\" ăn ốc nói mò\" ám chỉ những người hay nói lời không fact, ăn nói fluff, phóng đại.",
+     "Ăn ốc nói mò nghĩa là người ta đưa ra một ý kiến không có căn cứ, dự đoán qua khung cảnh mà không xác nhận chính xác.",
+     "\"Ăn ốc nói mò\" trong tục ngữ thường được hiểu là nói năng củ-uppercase, phụ thuộc hoàn toàn vào sự hiểu biết của đối phương.",
+     "\"Nói mò\" trong câu này không phải là một thuật ngữ giao dịch chính thức, mà là cách民眾 thường nói để nói rằng người đó không biết rõ hoặc không chắc chắn về điều gì. Một cách trích dẫn từ tục ngữ Việt Nam, câu này mượn hàm"
+    ]
+   }
+  },
+  "nham-muc": {
+   "prompt": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nSổ tay tục ngữ:\n- Mò kim đáy bể: tìm một thứ rất khó tìm.\n\nCâu \"Ăn ốc nói mò\" nghĩa là gì? Trả lời ngắn.<|im_end|>\n<|im_start|>assistant\n",
+   "prompt_tokens": 72,
+   "steps": [
+    {
+     "candidates": [
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.4612,
+       "logit": 20.646
+      },
+      {
+       "id": 34,
+       "piece": "C",
+       "p": 0.2196,
+       "logit": 19.904
+      },
+      {
+       "id": 46316,
+       "piece": "\"C",
+       "p": 0.0835,
+       "logit": 18.937
+      },
+      {
+       "id": 133321,
+       "piece": "Ă",
+       "p": 0.0522,
+       "logit": 18.467
+      },
+      {
+       "id": 73527,
+       "piece": "\"M",
+       "p": 0.0379,
+       "logit": 18.149
+      },
+      {
+       "id": 40225,
+       "piece": "Đ",
+       "p": 0.0303,
+       "logit": 17.925
+      },
+      {
+       "id": 29133,
+       "piece": "\"A",
+       "p": 0.0123,
+       "logit": 17.024
+      },
+      {
+       "id": 124626,
+       "piece": "ăn",
+       "p": 0.0114,
+       "logit": 16.946
+      }
+     ],
+     "chosen": "\""
+    },
+    {
+     "candidates": [
+      {
+       "id": 133321,
+       "piece": "Ă",
+       "p": 0.9929,
+       "logit": 23.729
+      },
+      {
+       "id": 124626,
+       "piece": "ăn",
+       "p": 0.0045,
+       "logit": 18.343
+      },
+      {
+       "id": 128442,
+       "piece": " ăn",
+       "p": 0.0015,
+       "logit": 17.237
+      },
+      {
+       "id": 32795,
+       "piece": "Â",
+       "p": 0.0002,
+       "logit": 15.194
+      },
+      {
+       "id": 20897,
+       "piece": "Ng",
+       "p": 0.0002,
+       "logit": 15.047
+      },
+      {
+       "id": 40225,
+       "piece": "Đ",
+       "p": 0.0001,
+       "logit": 14.54
+      },
+      {
+       "id": 43701,
+       "piece": "Á",
+       "p": 0.0001,
+       "logit": 14.486
+      },
+      {
+       "id": 145338,
+       "piece": "Ā",
+       "p": 0.0001,
+       "logit": 14.142
+      }
+     ],
+     "chosen": "Ă"
+    },
+    {
+     "candidates": [
+      {
+       "id": 77,
+       "piece": "n",
+       "p": 0.9999,
+       "logit": 26.221
+      },
+      {
+       "id": 968,
+       "piece": "ng",
+       "p": 0.0,
+       "logit": 15.315
+      },
+      {
+       "id": 7370,
+       "piece": "nn",
+       "p": 0.0,
+       "logit": 15.311
+      },
+      {
+       "id": 45,
+       "piece": "N",
+       "p": 0.0,
+       "logit": 14.617
+      },
+      {
+       "id": 86749,
+       "piece": "nP",
+       "p": 0.0,
+       "logit": 14.532
+      },
+      {
+       "id": 76,
+       "piece": "m",
+       "p": 0.0,
+       "logit": 14.304
+      },
+      {
+       "id": 2108,
+       "piece": "н",
+       "p": 0.0,
+       "logit": 13.834
+      },
+      {
+       "id": 43786,
+       "piece": "'n",
+       "p": 0.0,
+       "logit": 13.278
+      }
+     ],
+     "chosen": "n"
+    },
+    {
+     "candidates": [
+      {
+       "id": 220,
+       "piece": " ",
+       "p": 0.9998,
+       "logit": 23.604
+      },
+      {
+       "id": 124504,
+       "piece": "ốc",
+       "p": 0.0,
+       "logit": 13.138
+      },
+      {
+       "id": 14845,
+       "piece": " ao",
+       "p": 0.0,
+       "logit": 12.693
+      },
+      {
+       "id": 7777,
+       "piece": " ng",
+       "p": 0.0,
+       "logit": 12.555
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0,
+       "logit": 12.025
+      },
+      {
+       "id": 297,
+       "piece": " o",
+       "p": 0.0,
+       "logit": 11.744
+      },
+      {
+       "id": 293,
+       "piece": " b",
+       "p": 0.0,
+       "logit": 11.719
+      },
+      {
+       "id": 308,
+       "piece": " n",
+       "p": 0.0,
+       "logit": 11.6
+      }
+     ],
+     "chosen": " "
+    },
+    {
+     "candidates": [
+      {
+       "id": 124504,
+       "piece": "ốc",
+       "p": 0.9994,
+       "logit": 26.262
+      },
+      {
+       "id": 125877,
+       "piece": "óc",
+       "p": 0.0004,
+       "logit": 18.326
+      },
+      {
+       "id": 29341,
+       "piece": "ác",
+       "p": 0.0001,
+       "logit": 17.391
+      },
+      {
+       "id": 27607,
+       "piece": "ố",
+       "p": 0.0,
+       "logit": 15.433
+      },
+      {
+       "id": 135211,
+       "piece": "Ố",
+       "p": 0.0,
+       "logit": 15.336
+      },
+      {
+       "id": 132540,
+       "piece": "ớt",
+       "p": 0.0,
+       "logit": 15.014
+      },
+      {
+       "id": 41603,
+       "piece": "ọ",
+       "p": 0.0,
+       "logit": 13.804
+      },
+      {
+       "id": 38715,
+       "piece": "ơ",
+       "p": 0.0,
+       "logit": 13.688
+      }
+     ],
+     "chosen": "ốc"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.9972,
+       "logit": 21.051
+      },
+      {
+       "id": 1977,
+       "piece": " say",
+       "p": 0.0006,
+       "logit": 13.672
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.0003,
+       "logit": 12.943
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0003,
+       "logit": 12.762
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0001,
+       "logit": 12.212
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.0001,
+       "logit": 11.946
+      },
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.0001,
+       "logit": 11.654
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0001,
+       "logit": 11.185
+      }
+     ],
+     "chosen": " nói"
+    },
+    {
+     "candidates": [
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.9993,
+       "logit": 22.444
+      },
+      {
+       "id": 220,
+       "piece": " ",
+       "p": 0.0002,
+       "logit": 13.772
+      },
+      {
+       "id": 364,
+       "piece": " '",
+       "p": 0.0001,
+       "logit": 13.172
+      },
+      {
+       "id": 308,
+       "piece": " n",
+       "p": 0.0,
+       "logit": 11.961
+      },
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.0,
+       "logit": 11.56
+      },
+      {
+       "id": 9497,
+       "piece": " mi",
+       "p": 0.0,
+       "logit": 11.257
+      },
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.0,
+       "logit": 11.113
+      },
+      {
+       "id": 65742,
+       "piece": " mó",
+       "p": 0.0,
+       "logit": 11.112
+      }
+     ],
+     "chosen": " m"
+    },
+    {
+     "candidates": [
+      {
+       "id": 22190,
+       "piece": "ò",
+       "p": 0.9999,
+       "logit": 25.955
+      },
+      {
+       "id": 85142,
+       "piece": "ỏ",
+       "p": 0.0,
+       "logit": 15.147
+      },
+      {
+       "id": 4458,
+       "piece": "è",
+       "p": 0.0,
+       "logit": 14.349
+      },
+      {
+       "id": 23531,
+       "piece": "ì",
+       "p": 0.0,
+       "logit": 13.48
+      },
+      {
+       "id": 11151,
+       "piece": "õ",
+       "p": 0.0,
+       "logit": 13.427
+      },
+      {
+       "id": 125437,
+       "piece": "òn",
+       "p": 0.0,
+       "logit": 13.25
+      },
+      {
+       "id": 24015,
+       "piece": "ông",
+       "p": 0.0,
+       "logit": 13.024
+      },
+      {
+       "id": 6,
+       "piece": "'",
+       "p": 0.0,
+       "logit": 12.539
+      }
+     ],
+     "chosen": "ò"
+    },
+    {
+     "candidates": [
+      {
+       "id": 1,
+       "piece": "\"",
+       "p": 0.9995,
+       "logit": 26.067
+      },
+      {
+       "id": 788,
+       "piece": "\":",
+       "p": 0.0003,
+       "logit": 17.98
+      },
+      {
+       "id": 497,
+       "piece": "\",",
+       "p": 0.0,
+       "logit": 15.425
+      },
+      {
+       "id": 37915,
+       "piece": " là",
+       "p": 0.0,
+       "logit": 15.276
+      },
+      {
+       "id": 854,
+       "piece": "”",
+       "p": 0.0,
+       "logit": 15.251
+      },
+      {
+       "id": 29209,
+       "piece": "\"(",
+       "p": 0.0,
+       "logit": 15.132
+      },
+      {
+       "id": 1335,
+       "piece": ",\"",
+       "p": 0.0,
+       "logit": 14.9
+      },
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.0,
+       "logit": 14.896
+      }
+     ],
+     "chosen": "\""
+    },
+    {
+     "candidates": [
+      {
+       "id": 37915,
+       "piece": " là",
+       "p": 0.4753,
+       "logit": 17.107
+      },
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.2752,
+       "logit": 16.561
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.1047,
+       "logit": 15.595
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0347,
+       "logit": 14.491
+      },
+      {
+       "id": 50196,
+       "piece": " mang",
+       "p": 0.0111,
+       "logit": 13.347
+      },
+      {
+       "id": 128454,
+       "piece": " thường",
+       "p": 0.0094,
+       "logit": 13.187
+      },
+      {
+       "id": 63478,
+       "piece": " được",
+       "p": 0.0088,
+       "logit": 13.118
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0071,
+       "logit": 12.899
+      }
+     ],
+     "chosen": " là"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.788,
+       "logit": 19.754
+      },
+      {
+       "id": 128884,
+       "piece": " tục",
+       "p": 0.1592,
+       "logit": 18.155
+      },
+      {
+       "id": 129260,
+       "piece": " câu",
+       "p": 0.0288,
+       "logit": 16.444
+      },
+      {
+       "id": 129705,
+       "piece": " cụ",
+       "p": 0.0044,
+       "logit": 14.567
+      },
+      {
+       "id": 128601,
+       "piece": " bài",
+       "p": 0.0024,
+       "logit": 13.953
+      },
+      {
+       "id": 129626,
+       "piece": " biểu",
+       "p": 0.0015,
+       "logit": 13.485
+      },
+      {
+       "id": 94576,
+       "piece": " từ",
+       "p": 0.0012,
+       "logit": 13.277
+      },
+      {
+       "id": 128338,
+       "piece": " hình",
+       "p": 0.001,
+       "logit": 13.067
+      }
+     ],
+     "chosen": " một"
+    },
+    {
+     "candidates": [
+      {
+       "id": 129260,
+       "piece": " câu",
+       "p": 0.4499,
+       "logit": 17.09
+      },
+      {
+       "id": 128884,
+       "piece": " tục",
+       "p": 0.3913,
+       "logit": 16.951
+      },
+      {
+       "id": 129705,
+       "piece": " cụ",
+       "p": 0.0273,
+       "logit": 14.287
+      },
+      {
+       "id": 94576,
+       "piece": " từ",
+       "p": 0.0126,
+       "logit": 13.515
+      },
+      {
+       "id": 128601,
+       "piece": " bài",
+       "p": 0.009,
+       "logit": 13.182
+      },
+      {
+       "id": 128338,
+       "piece": " hình",
+       "p": 0.0083,
+       "logit": 13.094
+      },
+      {
+       "id": 129626,
+       "piece": " biểu",
+       "p": 0.007,
+       "logit": 12.932
+      },
+      {
+       "id": 128859,
+       "piece": " thuật",
+       "p": 0.0062,
+       "logit": 12.813
+      }
+     ],
+     "chosen": " câu"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128884,
+       "piece": " tục",
+       "p": 0.9861,
+       "logit": 19.974
+      },
+      {
+       "id": 128394,
+       "piece": " dân",
+       "p": 0.002,
+       "logit": 13.755
+      },
+      {
+       "id": 259,
+       "piece": " t",
+       "p": 0.0019,
+       "logit": 13.74
+      },
+      {
+       "id": 120162,
+       "piece": "俚",
+       "p": 0.0016,
+       "logit": 13.562
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0014,
+       "logit": 13.449
+      },
+      {
+       "id": 128607,
+       "piece": " tiếng",
+       "p": 0.001,
+       "logit": 13.037
+      },
+      {
+       "id": 1319,
+       "piece": " ph",
+       "p": 0.0004,
+       "logit": 12.114
+      },
+      {
+       "id": 129057,
+       "piece": " cổ",
+       "p": 0.0003,
+       "logit": 12.004
+      }
+     ],
+     "chosen": " tục"
+    },
+    {
+     "candidates": [
+      {
+       "id": 133687,
+       "piece": " ngữ",
+       "p": 0.9999,
+       "logit": 24.123
+      },
+      {
+       "id": 130554,
+       "piece": " lệ",
+       "p": 0.0,
+       "logit": 12.999
+      },
+      {
+       "id": 128431,
+       "piece": " ý",
+       "p": 0.0,
+       "logit": 12.914
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0,
+       "logit": 12.695
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0,
+       "logit": 12.485
+      },
+      {
+       "id": 7777,
+       "piece": " ng",
+       "p": 0.0,
+       "logit": 12.122
+      },
+      {
+       "id": 94576,
+       "piece": " từ",
+       "p": 0.0,
+       "logit": 11.631
+      },
+      {
+       "id": 14854,
+       "piece": " đ",
+       "p": 0.0,
+       "logit": 11.524
+      }
+     ],
+     "chosen": " ngữ"
+    },
+    {
+     "candidates": [
+      {
+       "id": 50196,
+       "piece": " mang",
+       "p": 0.1105,
+       "logit": 13.161
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.097,
+       "logit": 13.03
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.087,
+       "logit": 12.921
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.0783,
+       "logit": 12.817
+      },
+      {
+       "id": 18698,
+       "piece": " á",
+       "p": 0.0587,
+       "logit": 12.529
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0482,
+       "logit": 12.33
+      },
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.0357,
+       "logit": 12.03
+      },
+      {
+       "id": 128607,
+       "piece": " tiếng",
+       "p": 0.0341,
+       "logit": 11.986
+      }
+     ],
+     "chosen": " mang"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128431,
+       "piece": " ý",
+       "p": 0.7142,
+       "logit": 18.473
+      },
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.1486,
+       "logit": 16.903
+      },
+      {
+       "id": 128439,
+       "piece": " tính",
+       "p": 0.0371,
+       "logit": 15.516
+      },
+      {
+       "id": 130734,
+       "piece": " hà",
+       "p": 0.0216,
+       "logit": 14.976
+      },
+      {
+       "id": 85852,
+       "piece": " lại",
+       "p": 0.013,
+       "logit": 14.466
+      },
+      {
+       "id": 92430,
+       "piece": " thông",
+       "p": 0.0116,
+       "logit": 14.353
+      },
+      {
+       "id": 128271,
+       "piece": " nhiều",
+       "p": 0.006,
+       "logit": 13.701
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0051,
+       "logit": 13.524
+      }
+     ],
+     "chosen": " ý"
+    },
+    {
+     "candidates": [
+      {
+       "id": 129598,
+       "piece": " nghĩa",
+       "p": 0.9819,
+       "logit": 19.918
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0035,
+       "logit": 14.272
+      },
+      {
+       "id": 98127,
+       "piece": " chỉ",
+       "p": 0.0032,
+       "logit": 14.195
+      },
+      {
+       "id": 128935,
+       "piece": " kiến",
+       "p": 0.0012,
+       "logit": 13.217
+      },
+      {
+       "id": 129608,
+       "piece": " tưởng",
+       "p": 0.0011,
+       "logit": 13.115
+      },
+      {
+       "id": 128311,
+       "piece": " chính",
+       "p": 0.0008,
+       "logit": 12.831
+      },
+      {
+       "id": 128444,
+       "piece": " vị",
+       "p": 0.0008,
+       "logit": 12.818
+      },
+      {
+       "id": 101516,
+       "piece": "寓",
+       "p": 0.0005,
+       "logit": 12.395
+      }
+     ],
+     "chosen": " nghĩa"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128611,
+       "piece": " tìm",
+       "p": 0.2132,
+       "logit": 14.979
+      },
+      {
+       "id": 37915,
+       "piece": " là",
+       "p": 0.1049,
+       "logit": 14.27
+      },
+      {
+       "id": 129509,
+       "piece": " tương",
+       "p": 0.0905,
+       "logit": 14.122
+      },
+      {
+       "id": 138239,
+       "piece": " ngược",
+       "p": 0.0681,
+       "logit": 13.837
+      },
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.0502,
+       "logit": 13.534
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0243,
+       "logit": 12.807
+      },
+      {
+       "id": 521,
+       "piece": " ch",
+       "p": 0.0239,
+       "logit": 12.792
+      },
+      {
+       "id": 25,
+       "piece": ":",
+       "p": 0.0238,
+       "logit": 12.785
+      }
+     ],
+     "chosen": " tìm"
+    },
+    {
+     "candidates": [
+      {
+       "id": 130158,
+       "piece": " kiếm",
+       "p": 0.6717,
+       "logit": 18.113
+      },
+      {
+       "id": 129061,
+       "piece": " hiểu",
+       "p": 0.1212,
+       "logit": 16.4
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0575,
+       "logit": 15.655
+      },
+      {
+       "id": 259,
+       "piece": " t",
+       "p": 0.0418,
+       "logit": 15.336
+      },
+      {
+       "id": 128391,
+       "piece": " thấy",
+       "p": 0.0185,
+       "logit": 14.524
+      },
+      {
+       "id": 63478,
+       "piece": " được",
+       "p": 0.0114,
+       "logit": 14.035
+      },
+      {
+       "id": 296,
+       "piece": " m",
+       "p": 0.0106,
+       "logit": 13.967
+      },
+      {
+       "id": 15122,
+       "piece": " ra",
+       "p": 0.0072,
+       "logit": 13.575
+      }
+     ],
+     "chosen": " kiếm"
+    },
+    {
+     "candidates": [
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.1775,
+       "logit": 14.87
+      },
+      {
+       "id": 128475,
+       "piece": " hoặc",
+       "p": 0.0947,
+       "logit": 14.243
+      },
+      {
+       "id": 47742,
+       "piece": " và",
+       "p": 0.0833,
+       "logit": 14.115
+      },
+      {
+       "id": 128639,
+       "piece": " khó",
+       "p": 0.0811,
+       "logit": 14.087
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0798,
+       "logit": 14.071
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0487,
+       "logit": 13.576
+      },
+      {
+       "id": 131307,
+       "piece": " sâu",
+       "p": 0.0176,
+       "logit": 12.561
+      },
+      {
+       "id": 128323,
+       "piece": " rất",
+       "p": 0.0176,
+       "logit": 12.559
+      }
+     ],
+     "chosen": ","
+    },
+    {
+     "candidates": [
+      {
+       "id": 131797,
+       "piece": " khám",
+       "p": 0.3832,
+       "logit": 15.987
+      },
+      {
+       "id": 129234,
+       "piece": " cố",
+       "p": 0.1265,
+       "logit": 14.879
+      },
+      {
+       "id": 128611,
+       "piece": " tìm",
+       "p": 0.0488,
+       "logit": 13.926
+      },
+      {
+       "id": 128344,
+       "piece": " nhưng",
+       "p": 0.0365,
+       "logit": 13.635
+      },
+      {
+       "id": 308,
+       "piece": " n",
+       "p": 0.0229,
+       "logit": 13.169
+      },
+      {
+       "id": 128486,
+       "piece": " giải",
+       "p": 0.0204,
+       "logit": 13.054
+      },
+      {
+       "id": 129367,
+       "piece": " mở",
+       "p": 0.0174,
+       "logit": 12.893
+      },
+      {
+       "id": 142094,
+       "piece": " phấn",
+       "p": 0.017,
+       "logit": 12.875
+      }
+     ],
+     "chosen": " khám"
+    },
+    {
+     "candidates": [
+      {
+       "id": 129108,
+       "piece": " phá",
+       "p": 0.9997,
+       "logit": 24.743
+      },
+      {
+       "id": 128990,
+       "piece": " nghiệm",
+       "p": 0.0002,
+       "logit": 16.199
+      },
+      {
+       "id": 128611,
+       "piece": " tìm",
+       "p": 0.0,
+       "logit": 14.391
+      },
+      {
+       "id": 130985,
+       "piece": " xét",
+       "p": 0.0,
+       "logit": 13.115
+      },
+      {
+       "id": 270,
+       "piece": " th",
+       "p": 0.0,
+       "logit": 12.594
+      },
+      {
+       "id": 131797,
+       "piece": " khám",
+       "p": 0.0,
+       "logit": 12.296
+      },
+      {
+       "id": 130489,
+       "piece": " chữa",
+       "p": 0.0,
+       "logit": 12.193
+      },
+      {
+       "id": 131491,
+       "piece": " hiểm",
+       "p": 0.0,
+       "logit": 12.088
+      }
+     ],
+     "chosen": " phá"
+    },
+    {
+     "candidates": [
+      {
+       "id": 13,
+       "piece": ".",
+       "p": 0.2756,
+       "logit": 16.607
+      },
+      {
+       "id": 128475,
+       "piece": " hoặc",
+       "p": 0.2156,
+       "logit": 16.361
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.1991,
+       "logit": 16.282
+      },
+      {
+       "id": 47742,
+       "piece": " và",
+       "p": 0.071,
+       "logit": 15.25
+      },
+      {
+       "id": 128344,
+       "piece": " nhưng",
+       "p": 0.0313,
+       "logit": 14.43
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0265,
+       "logit": 14.266
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0157,
+       "logit": 13.744
+      },
+      {
+       "id": 128639,
+       "piece": " khó",
+       "p": 0.0144,
+       "logit": 13.652
+      }
+     ],
+     "chosen": "."
+    },
+    {
+     "candidates": [
+      {
+       "id": 131031,
+       "piece": " Nó",
+       "p": 0.152,
+       "logit": 13.15
+      },
+      {
+       "id": 151645,
+       "piece": "<|im_end|>",
+       "p": 0.0996,
+       "logit": 12.727
+      },
+      {
+       "id": 1163,
+       "piece": " Tr",
+       "p": 0.0929,
+       "logit": 12.658
+      },
+      {
+       "id": 356,
+       "piece": " C",
+       "p": 0.07,
+       "logit": 12.374
+      },
+      {
+       "id": 99652,
+       "piece": "它",
+       "p": 0.0444,
+       "logit": 11.92
+      },
+      {
+       "id": 130244,
+       "piece": " Đây",
+       "p": 0.0321,
+       "logit": 11.594
+      },
+      {
+       "id": 350,
+       "piece": " T",
+       "p": 0.0284,
+       "logit": 11.473
+      },
+      {
+       "id": 730,
+       "piece": " K",
+       "p": 0.0247,
+       "logit": 11.333
+      }
+     ],
+     "chosen": " Nó"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128454,
+       "piece": " thường",
+       "p": 0.0803,
+       "logit": 13.668
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0732,
+       "logit": 13.576
+      },
+      {
+       "id": 136674,
+       "piece": " nhắc",
+       "p": 0.0699,
+       "logit": 13.531
+      },
+      {
+       "id": 128960,
+       "piece": " diễn",
+       "p": 0.0675,
+       "logit": 13.494
+      },
+      {
+       "id": 128254,
+       "piece": " thể",
+       "p": 0.0597,
+       "logit": 13.373
+      },
+      {
+       "id": 98127,
+       "piece": " chỉ",
+       "p": 0.0476,
+       "logit": 13.145
+      },
+      {
+       "id": 137429,
+       "piece": " nhấn",
+       "p": 0.0471,
+       "logit": 13.135
+      },
+      {
+       "id": 28776,
+       "piece": " có",
+       "p": 0.0285,
+       "logit": 12.633
+      }
+     ],
+     "chosen": " thường"
+    },
+    {
+     "candidates": [
+      {
+       "id": 63478,
+       "piece": " được",
+       "p": 0.801,
+       "logit": 18.675
+      },
+      {
+       "id": 128469,
+       "piece": " dùng",
+       "p": 0.0804,
+       "logit": 16.376
+      },
+      {
+       "id": 102688,
+       "piece": "用来",
+       "p": 0.0293,
+       "logit": 15.368
+      },
+      {
+       "id": 128353,
+       "piece": " sử",
+       "p": 0.0266,
+       "logit": 15.27
+      },
+      {
+       "id": 128960,
+       "piece": " diễn",
+       "p": 0.0125,
+       "logit": 14.513
+      },
+      {
+       "id": 98127,
+       "piece": " chỉ",
+       "p": 0.0069,
+       "logit": 13.923
+      },
+      {
+       "id": 128456,
+       "piece": " đề",
+       "p": 0.0048,
+       "logit": 13.564
+      },
+      {
+       "id": 132278,
+       "piece": " xuyên",
+       "p": 0.0045,
+       "logit": 13.499
+      }
+     ],
+     "chosen": " được"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128353,
+       "piece": " sử",
+       "p": 0.6227,
+       "logit": 18.378
+      },
+      {
+       "id": 128469,
+       "piece": " dùng",
+       "p": 0.2238,
+       "logit": 17.355
+      },
+      {
+       "id": 129061,
+       "piece": " hiểu",
+       "p": 0.0758,
+       "logit": 16.272
+      },
+      {
+       "id": 1062,
+       "piece": " co",
+       "p": 0.0135,
+       "logit": 14.548
+      },
+      {
+       "id": 128740,
+       "piece": " ứng",
+       "p": 0.0078,
+       "logit": 14.001
+      },
+      {
+       "id": 129470,
+       "piece": " áp",
+       "p": 0.0071,
+       "logit": 13.897
+      },
+      {
+       "id": 856,
+       "piece": " x",
+       "p": 0.0051,
+       "logit": 13.578
+      },
+      {
+       "id": 128486,
+       "piece": " giải",
+       "p": 0.0045,
+       "logit": 13.44
+      }
+     ],
+     "chosen": " sử"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128284,
+       "piece": " dụng",
+       "p": 0.9999,
+       "logit": 27.745
+      },
+      {
+       "id": 85536,
+       "piece": " dung",
+       "p": 0.0,
+       "logit": 17.78
+      },
+      {
+       "id": 128356,
+       "piece": " lý",
+       "p": 0.0,
+       "logit": 14.339
+      },
+      {
+       "id": 147789,
+       "piece": "⽤",
+       "p": 0.0,
+       "logit": 14.33
+      },
+      {
+       "id": 968,
+       "piece": "ng",
+       "p": 0.0,
+       "logit": 13.517
+      },
+      {
+       "id": 128469,
+       "piece": " dùng",
+       "p": 0.0,
+       "logit": 12.997
+      },
+      {
+       "id": 129347,
+       "piece": " hữu",
+       "p": 0.0,
+       "logit": 12.591
+      },
+      {
+       "id": 130554,
+       "piece": " lệ",
+       "p": 0.0,
+       "logit": 12.125
+      }
+     ],
+     "chosen": " dụng"
+    },
+    {
+     "candidates": [
+      {
+       "id": 79668,
+       "piece": " để",
+       "p": 0.9059,
+       "logit": 21.987
+      },
+      {
+       "id": 94994,
+       "piece": " khi",
+       "p": 0.0738,
+       "logit": 19.48
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0173,
+       "logit": 18.029
+      },
+      {
+       "id": 2600,
+       "piece": " cho",
+       "p": 0.0005,
+       "logit": 14.418
+      },
+      {
+       "id": 128260,
+       "piece": " như",
+       "p": 0.0004,
+       "logit": 14.354
+      },
+      {
+       "id": 131763,
+       "piece": " nhằm",
+       "p": 0.0003,
+       "logit": 13.937
+      },
+      {
+       "id": 116802,
+       "piece": "来形容",
+       "p": 0.0002,
+       "logit": 13.782
+      },
+      {
+       "id": 128725,
+       "piece": " nếu",
+       "p": 0.0002,
+       "logit": 13.489
+      }
+     ],
+     "chosen": " để"
+    },
+    {
+     "candidates": [
+      {
+       "id": 98127,
+       "piece": " chỉ",
+       "p": 0.4294,
+       "logit": 16.798
+      },
+      {
+       "id": 130179,
+       "piece": " mô",
+       "p": 0.1374,
+       "logit": 15.659
+      },
+      {
+       "id": 128960,
+       "piece": " diễn",
+       "p": 0.1079,
+       "logit": 15.417
+      },
+      {
+       "id": 128339,
+       "piece": " nói",
+       "p": 0.0991,
+       "logit": 15.332
+      },
+      {
+       "id": 136674,
+       "piece": " nhắc",
+       "p": 0.0261,
+       "logit": 13.997
+      },
+      {
+       "id": 128456,
+       "piece": " đề",
+       "p": 0.0257,
+       "logit": 13.981
+      },
+      {
+       "id": 9497,
+       "piece": " mi",
+       "p": 0.0182,
+       "logit": 13.636
+      },
+      {
+       "id": 137429,
+       "piece": " nhấn",
+       "p": 0.017,
+       "logit": 13.568
+      }
+     ],
+     "chosen": " chỉ"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128289,
+       "piece": " việc",
+       "p": 0.7677,
+       "logit": 18.37
+      },
+      {
+       "id": 128373,
+       "piece": " hành",
+       "p": 0.0606,
+       "logit": 15.831
+      },
+      {
+       "id": 128277,
+       "piece": " sự",
+       "p": 0.0323,
+       "logit": 15.202
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0298,
+       "logit": 15.122
+      },
+      {
+       "id": 128253,
+       "piece": " những",
+       "p": 0.0244,
+       "logit": 14.921
+      },
+      {
+       "id": 128251,
+       "piece": " người",
+       "p": 0.017,
+       "logit": 14.562
+      },
+      {
+       "id": 94994,
+       "piece": " khi",
+       "p": 0.01,
+       "logit": 14.033
+      },
+      {
+       "id": 128360,
+       "piece": " cần",
+       "p": 0.0058,
+       "logit": 13.488
+      }
+     ],
+     "chosen": " việc"
+    },
+    {
+     "candidates": [
+      {
+       "id": 129234,
+       "piece": " cố",
+       "p": 0.4072,
+       "logit": 16.409
+      },
+      {
+       "id": 128611,
+       "piece": " tìm",
+       "p": 0.2432,
+       "logit": 15.893
+      },
+      {
+       "id": 128266,
+       "piece": " làm",
+       "p": 0.0295,
+       "logit": 13.783
+      },
+      {
+       "id": 131797,
+       "piece": " khám",
+       "p": 0.0193,
+       "logit": 13.36
+      },
+      {
+       "id": 73586,
+       "piece": " đi",
+       "p": 0.0142,
+       "logit": 13.056
+      },
+      {
+       "id": 128424,
+       "piece": " tiếp",
+       "p": 0.0141,
+       "logit": 13.048
+      },
+      {
+       "id": 53037,
+       "piece": " không",
+       "p": 0.0132,
+       "logit": 12.981
+      },
+      {
+       "id": 308,
+       "piece": " n",
+       "p": 0.0107,
+       "logit": 12.766
+      }
+     ],
+     "chosen": " cố"
+    },
+    {
+     "candidates": [
+      {
+       "id": 137827,
+       "piece": " gắng",
+       "p": 0.9689,
+       "logit": 21.043
+      },
+      {
+       "id": 128611,
+       "piece": " tìm",
+       "p": 0.0277,
+       "logit": 17.488
+      },
+      {
+       "id": 128419,
+       "piece": " tình",
+       "p": 0.0008,
+       "logit": 14.002
+      },
+      {
+       "id": 128431,
+       "piece": " ý",
+       "p": 0.0004,
+       "logit": 13.192
+      },
+      {
+       "id": 128580,
+       "piece": " vấn",
+       "p": 0.0002,
+       "logit": 12.284
+      },
+      {
+       "id": 73586,
+       "piece": " đi",
+       "p": 0.0001,
+       "logit": 12.14
+      },
+      {
+       "id": 14854,
+       "piece": " đ",
+       "p": 0.0001,
+       "logit": 12.044
+      },
+      {
+       "id": 103749,
+       "piece": "不懈",
+       "p": 0.0001,
+       "logit": 12.015
+      }
+     ],
+     "chosen": " gắng"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128611,
+       "piece": " tìm",
+       "p": 0.5335,
+       "logit": 16.817
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.1028,
+       "logit": 15.171
+      },
+      {
+       "id": 47742,
+       "piece": " và",
+       "p": 0.0576,
+       "logit": 14.592
+      },
+      {
+       "id": 308,
+       "piece": " n",
+       "p": 0.0349,
+       "logit": 14.091
+      },
+      {
+       "id": 128266,
+       "piece": " làm",
+       "p": 0.0254,
+       "logit": 13.771
+      },
+      {
+       "id": 79668,
+       "piece": " để",
+       "p": 0.021,
+       "logit": 13.584
+      },
+      {
+       "id": 132629,
+       "piece": " vượt",
+       "p": 0.0142,
+       "logit": 13.189
+      },
+      {
+       "id": 131797,
+       "piece": " khám",
+       "p": 0.0106,
+       "logit": 12.898
+      }
+     ],
+     "chosen": " tìm"
+    },
+    {
+     "candidates": [
+      {
+       "id": 129061,
+       "piece": " hiểu",
+       "p": 0.629,
+       "logit": 19.262
+      },
+      {
+       "id": 130158,
+       "piece": " kiếm",
+       "p": 0.2119,
+       "logit": 18.174
+      },
+      {
+       "id": 15122,
+       "piece": " ra",
+       "p": 0.0934,
+       "logit": 17.355
+      },
+      {
+       "id": 128391,
+       "piece": " thấy",
+       "p": 0.0215,
+       "logit": 15.885
+      },
+      {
+       "id": 128328,
+       "piece": " cách",
+       "p": 0.012,
+       "logit": 15.299
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0044,
+       "logit": 14.294
+      },
+      {
+       "id": 259,
+       "piece": " t",
+       "p": 0.0028,
+       "logit": 13.855
+      },
+      {
+       "id": 63478,
+       "piece": " được",
+       "p": 0.0022,
+       "logit": 13.6
+      }
+     ],
+     "chosen": " hiểu"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128475,
+       "piece": " hoặc",
+       "p": 0.3933,
+       "logit": 17.826
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.2059,
+       "logit": 17.179
+      },
+      {
+       "id": 128265,
+       "piece": " về",
+       "p": 0.1085,
+       "logit": 16.539
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0983,
+       "logit": 16.439
+      },
+      {
+       "id": 128253,
+       "piece": " những",
+       "p": 0.0324,
+       "logit": 15.33
+      },
+      {
+       "id": 47742,
+       "piece": " và",
+       "p": 0.0269,
+       "logit": 15.145
+      },
+      {
+       "id": 128334,
+       "piece": " điều",
+       "p": 0.0269,
+       "logit": 15.144
+      },
+      {
+       "id": 92430,
+       "piece": " thông",
+       "p": 0.0147,
+       "logit": 14.541
+      }
+     ],
+     "chosen": " hoặc"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128486,
+       "piece": " giải",
+       "p": 0.329,
+       "logit": 16.438
+      },
+      {
+       "id": 131797,
+       "piece": " khám",
+       "p": 0.1922,
+       "logit": 15.901
+      },
+      {
+       "id": 128611,
+       "piece": " tìm",
+       "p": 0.149,
+       "logit": 15.647
+      },
+      {
+       "id": 128266,
+       "piece": " làm",
+       "p": 0.0399,
+       "logit": 14.329
+      },
+      {
+       "id": 128336,
+       "piece": " thực",
+       "p": 0.0339,
+       "logit": 14.165
+      },
+      {
+       "id": 129061,
+       "piece": " hiểu",
+       "p": 0.0257,
+       "logit": 13.889
+      },
+      {
+       "id": 129367,
+       "piece": " mở",
+       "p": 0.0138,
+       "logit": 13.268
+      },
+      {
+       "id": 128292,
+       "piece": " học",
+       "p": 0.0125,
+       "logit": 13.168
+      }
+     ],
+     "chosen": " giải"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128784,
+       "piece": " quyết",
+       "p": 0.7965,
+       "logit": 20.558
+      },
+      {
+       "id": 130925,
+       "piece": " đáp",
+       "p": 0.142,
+       "logit": 18.833
+      },
+      {
+       "id": 128745,
+       "piece": " thích",
+       "p": 0.0496,
+       "logit": 17.781
+      },
+      {
+       "id": 58865,
+       "piece": " mã",
+       "p": 0.0062,
+       "logit": 15.697
+      },
+      {
+       "id": 132367,
+       "piece": " tỏ",
+       "p": 0.001,
+       "logit": 13.898
+      },
+      {
+       "id": 99351,
+       "piece": "决",
+       "p": 0.0007,
+       "logit": 13.482
+      },
+      {
+       "id": 99590,
+       "piece": "答",
+       "p": 0.0006,
+       "logit": 13.349
+      },
+      {
+       "id": 128597,
+       "piece": " trí",
+       "p": 0.0005,
+       "logit": 13.124
+      }
+     ],
+     "chosen": " quyết"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128580,
+       "piece": " vấn",
+       "p": 0.4716,
+       "logit": 19.608
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.4239,
+       "logit": 19.501
+      },
+      {
+       "id": 128253,
+       "piece": " những",
+       "p": 0.0361,
+       "logit": 17.037
+      },
+      {
+       "id": 270,
+       "piece": " th",
+       "p": 0.0172,
+       "logit": 16.296
+      },
+      {
+       "id": 78228,
+       "piece": " các",
+       "p": 0.0132,
+       "logit": 16.032
+      },
+      {
+       "id": 128639,
+       "piece": " khó",
+       "p": 0.0058,
+       "logit": 15.212
+      },
+      {
+       "id": 129260,
+       "piece": " câu",
+       "p": 0.0051,
+       "logit": 15.076
+      },
+      {
+       "id": 128334,
+       "piece": " điều",
+       "p": 0.0033,
+       "logit": 14.653
+      }
+     ],
+     "chosen": " vấn"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128456,
+       "piece": " đề",
+       "p": 0.9998,
+       "logit": 24.447
+      },
+      {
+       "id": 132864,
+       "piece": " nạn",
+       "p": 0.0001,
+       "logit": 14.766
+      },
+      {
+       "id": 130925,
+       "piece": " đáp",
+       "p": 0.0,
+       "logit": 14.097
+      },
+      {
+       "id": 14854,
+       "piece": " đ",
+       "p": 0.0,
+       "logit": 13.739
+      },
+      {
+       "id": 142303,
+       "piece": " Đề",
+       "p": 0.0,
+       "logit": 13.686
+      },
+      {
+       "id": 79668,
+       "piece": " để",
+       "p": 0.0,
+       "logit": 13.174
+      },
+      {
+       "id": 33872,
+       "piece": "题",
+       "p": 0.0,
+       "logit": 12.282
+      },
+      {
+       "id": 128597,
+       "piece": " trí",
+       "p": 0.0,
+       "logit": 12.151
+      }
+     ],
+     "chosen": " đề"
+    },
+    {
+     "candidates": [
+      {
+       "id": 128639,
+       "piece": " khó",
+       "p": 0.4918,
+       "logit": 18.357
+      },
+      {
+       "id": 13,
+       "piece": ".",
+       "p": 0.1894,
+       "logit": 17.402
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.1057,
+       "logit": 16.819
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.0681,
+       "logit": 16.379
+      },
+      {
+       "id": 128352,
+       "piece": " nào",
+       "p": 0.0292,
+       "logit": 15.532
+      },
+      {
+       "id": 142244,
+       "piece": " phức",
+       "p": 0.0272,
+       "logit": 15.463
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0158,
+       "logit": 14.92
+      },
+      {
+       "id": 128382,
+       "piece": " gì",
+       "p": 0.0108,
+       "logit": 14.541
+      }
+     ],
+     "chosen": " khó"
+    },
+    {
+     "candidates": [
+      {
+       "id": 130909,
+       "piece": " khăn",
+       "p": 0.9639,
+       "logit": 19.476
+      },
+      {
+       "id": 13,
+       "piece": ".",
+       "p": 0.0159,
+       "logit": 15.371
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.0032,
+       "logit": 13.779
+      },
+      {
+       "id": 129061,
+       "piece": " hiểu",
+       "p": 0.0029,
+       "logit": 13.66
+      },
+      {
+       "id": 20303,
+       "piece": " nh",
+       "p": 0.0023,
+       "logit": 13.457
+      },
+      {
+       "id": 128486,
+       "piece": " giải",
+       "p": 0.0011,
+       "logit": 12.737
+      },
+      {
+       "id": 128439,
+       "piece": " tính",
+       "p": 0.0008,
+       "logit": 12.371
+      },
+      {
+       "id": 106006,
+       "piece": "一时",
+       "p": 0.0006,
+       "logit": 12.142
+      }
+     ],
+     "chosen": " khăn"
+    },
+    {
+     "candidates": [
+      {
+       "id": 13,
+       "piece": ".",
+       "p": 0.9115,
+       "logit": 21.658
+      },
+      {
+       "id": 11,
+       "piece": ",",
+       "p": 0.055,
+       "logit": 18.849
+      },
+      {
+       "id": 69086,
+       "piece": " trong",
+       "p": 0.0174,
+       "logit": 17.698
+      },
+      {
+       "id": 126199,
+       "piece": " mà",
+       "p": 0.0024,
+       "logit": 15.703
+      },
+      {
+       "id": 128249,
+       "piece": " một",
+       "p": 0.0015,
+       "logit": 15.248
+      },
+      {
+       "id": 128269,
+       "piece": " ở",
+       "p": 0.0014,
+       "logit": 15.196
+      },
+      {
+       "id": 128352,
+       "piece": " nào",
+       "p": 0.0014,
+       "logit": 15.189
+      },
+      {
+       "id": 128411,
+       "piece": " bằng",
+       "p": 0.0012,
+       "logit": 15.034
+      }
+     ],
+     "chosen": "."
+    },
+    {
+     "candidates": [
+      {
+       "id": 151645,
+       "piece": "<|im_end|>",
+       "p": 0.9669,
+       "logit": 17.799
+      },
+      {
+       "id": 1163,
+       "piece": " Tr",
+       "p": 0.0047,
+       "logit": 12.476
+      },
+      {
+       "id": 356,
+       "piece": " C",
+       "p": 0.0041,
+       "logit": 12.337
+      },
+      {
+       "id": 130244,
+       "piece": " Đây",
+       "p": 0.0025,
+       "logit": 11.837
+      },
+      {
+       "id": 350,
+       "piece": " T",
+       "p": 0.0021,
+       "logit": 11.645
+      },
+      {
+       "id": 330,
+       "piece": " \"",
+       "p": 0.0015,
+       "logit": 11.337
+      },
+      {
+       "id": 129182,
+       "piece": " Không",
+       "p": 0.0006,
+       "logit": 10.382
+      },
+      {
+       "id": 422,
+       "piece": " D",
+       "p": 0.0006,
+       "logit": 10.362
+      }
+     ],
+     "chosen": "<|im_end|>"
+    }
+   ],
+   "greedy": "\"Ăn ốc nói mò\" là một câu tục ngữ mang ý nghĩa tìm kiếm, khám phá. Nó thường được sử dụng để chỉ việc cố gắng tìm hiểu hoặc giải quyết vấn đề khó khăn.",
+   "samples": {
+    "0.7": [
+     "\"Ăn ốc nói mò\" là một câu tục ngữ nói về việc một người đã bị lừa hoặc gặp rắc rối, nhưng sau đó họ tìm ra sự thật và nói lời giải thích.",
+     "\"Ăn ốc nói mò\" nghĩa là bạn đang cố gắng tìm hiểu hoặc giải quyết vấn đề, nhưng chưa tìm thấy thông tin chính xác hoặc thích ứng tốt với tình huống.",
+     "\"Ăn ốc nói mò\" nghĩa là nói rằng ăn ốc có thể khiến bạn cảm thấy say, giống như đang mò mò trong một bể đáy.",
+     "\"Ăn ốc nói mò\" là tục ngữ dân gian ám chỉ việc không tìm được gì, hoặc không biết điều gì, thậm chí là ăn ốc mà vẫn không biết.",
+     "Câu \"Ăn ốc nói mò\" nghĩa là bạn đang tìm kiếm hoặc nói về một vấn đề khó tìm, giống như việc ăn ốc mà phải tìm kiếm trong đáy bể.",
+     "\"Ăn ốc nói mò\" nghĩa là nghe lời người khác có thể không chính xác.",
+     "\"Ăn ốc nói mò\" nghĩa là nói rằng một người có sự đam mê hoặc tìm kiếm một điều gì đó rất cụ thể, thậm chí có thể đến mức độ khó tin.",
+     "\"Ăn ốc nói mò\" nghĩa là nói chuyện trống rỗng, thiếu nội dung.",
+     "\"Ăn ốc nói mò\" là một tục ngữ nói về việc someone cố gắng làm việc không hiệu quả hoặc tham gia vào một lĩnh vực mà họ không được đào tạo hoặc không có tài năng.",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ nói về một người đàn ông đầy lòng tốt và biết ơn. Trong câu, \"ốc\" được ví von là người nghèo khó, còn \"mò\" là việc tìm kiếm, mò mẫm. Điều này",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ có ý nghĩa tương tự như \"Mò kim đáy bể\", cũng là một câu tục ngữ nói về việc tìm kiếm một thứ rất khó khăn. Trong câu này, người ta đang nói về việc tìm kiếm hoặc",
+     "Câu \"Ăn ốc nói mò\" nghĩa là nói một người thích tìm kiếm, khám phá hoặc giải trí ở mức độ cao.",
+     "\"Câu 'Ăn ốc nói mò' nghĩa là: ăn ốc thì không biết nói gì.\"",
+     "\"Ăn ốc nói mò\" là một tục ngữ nói về việc một người thường xuyên tìm kiếm và tìm hiểu mới mẻ, nhưng không nhất thiết phải là một thứ gì đó khó tìm. Nó thể hiện niềm đam mê và thích khám phá.",
+     "Câu \"Ăn ốc nói mò\" có thể hiểu là \"ăn ốc thì nói mò\" hoặc \"ăn ốc thì mò\". Trong ngữ cảnh này, \"mò\" thường được hiểu là tìm kiếm,打听，mà ốc là vật nuôi phổ",
+     "Đây là một câu tục ngữ, nghĩa là \"ăn ốc thì nói không mò\" - tức là ăn món ăn nào thì nói về món đó.",
+     "\"Ăn ốc nói mò\" là tục ngữ mang ý nghĩa tìm kiếm, cố gắng. Nó nhấn mạnh dù gặp khó khăn hay sai lầm, nhưng người ta vẫn坚持不懈寻找答案或解决问题。",
+     "Ăn ốc nói mò nghĩa là người đó đang rất khó tìm.",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ diễn đạt sự say mê, đam mê hay ham muốn một điều gì đó.",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ, nghĩa là người ta nên tìm hiểu và học hỏi từ những người có kiến thức hoặc kỹ năng tốt hơn mình."
+    ],
+    "1.0": [
+     "\"Bạn không bao giờ có thể ăn được tất cả mọi thứ.\"",
+     "\"Ăn ốc nói mò\" nghĩa là bạn đang cố gắng giải quyết một vấn đề khó khăn, giống như tìm mò trong đáy bể.",
+     "\"Ăn ỏi nói mò\" nghĩa là nói tất cả đều biết tối thiểu, kể cả những điều không đáng quan tâm.",
+     "Câu \"Ăn ốc nói mò\" là một tục ngữ ám chỉ nói không hay.",
+     "\"Cảm ơn bạn đã đi tìm tôi và nói bạn biết tôi. Điều này quả là một lần tìm kiếm khó tìm.\"",
+     "\"Ăn ốc nói mò\" nghĩa là nghe lời người già, nhìn quen rồi làm theo dễ hỏng.",
+     "Ăn ốc nói mò còn được nói là \"Mò ốc đáy bể\". Cụm này có nghĩa là muốn tìm kiếm hoặc khám phá cái gì đó để biết thông tin mới, thông qua sự cố gắng khắc nghiệt như việc phải đi sâu vào bể.\n\n",
+     "\"Ăn ốc nói mò\" nghĩa là nói lương thực hàng tháng ăn, không thiếu gì.",
+     "\"Ăn ốc nói mò\" là một tục ngữ gần gũi và truyền thống, thay vì chỉ tham dự vào \"mò kim đáy bể\" như đã mô tả. Ý chính là:\n\nBạn nên nghe ý kiến trước khi quyết định, hoặc",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ tinh tế. Con chim ốc nói mò (mò chỉ là trạng từ hành động trong đây) nghĩa là con chim ốc rất thông minh, dũng cảm mà không cần đợi rác mà đã tìm",
+     "Câu \"Ăn ốc nói mò\" nghĩa là khi con ốc chăm chỉ mò mò trong cua nhặt cơm và cuối cùng cũng有幸觅到食物。",
+     "Câu \"Ăn ốc nói mò\" nghĩa là nói một người mò đến nơi, nhưng không có gì để giới thiệu nên chỉ⽤ cảm quan thính\\_cứu\\_gọi\\_được.",
+     "\"Câu 'ăn ốc nói mò' nghĩa là ăn ốc thì biết mò.\"",
+     "\"Là câu ám chỉ việc bố silicon\".",
+     "Câu \"Ăn ốc nói mò\" có thể có nhiều nghĩa khác nhau, nhưng phổ biến nhất là:\n\nNghĩa là không tin tưởng người khác hay nói láo.\n\nKý hiệu trong tục ngữ: 人生的不如意事十之八九。",
+     "Đồng ý với ý kiến của bạn, \"ăn ốc nói mò\" là một câu tục ngữ mang ý nghĩa tương tự như \"mò kim đáy bể\". Chủ đề chính của câu này là một người ngụy nhận ra sự thật mà họ không hề biết trước,",
+     "\" ăn ốc nói mò \" là một tục ngữ mang ý nghĩa thầm thức chỉ cần một cái tổ,那人就可以轻易取得成果，比喻一点小行动就可以带来很大的收获。",
+     "Ăn ốc nói mò nghĩa là người đó nói rất hay và thông thạo, có kiến thức sâu rộng về những vấn đề liên quan.",
+     "\"Ăn ốc nói mò\" là một câu tục ngữ diễn đạt sự say mê, đam mê mạnh mẽ trong việc khám phá, tìm hiểu.",
+     "\"Nghĩa là ăn ốc nói mà không ai thấy, chỉ có nhau biết.\""
+    ]
+   }
+  }
+ },
+ "raw": [
+  {
+   "text": "Gần mực thì đen, gần đèn thì",
+   "tokens": [
+    "G",
+    "ần",
+    " m",
+    "ực",
+    " thì",
+    " đen",
+    ",",
+    " gần",
+    " đèn",
+    " thì"
+   ],
+   "candidates": [
+    {
+     "piece": " sáng",
+     "p": 0.755
+    },
+    {
+     "piece": " trắng",
+     "p": 0.0692
+    },
+    {
+     "piece": " á",
+     "p": 0.0434
+    },
+    {
+     "piece": " đỏ",
+     "p": 0.0358
+    },
+    {
+     "piece": " x",
+     "p": 0.0124
+    },
+    {
+     "piece": " r",
+     "p": 0.0072
+    },
+    {
+     "piece": " nh",
+     "p": 0.0065
+    },
+    {
+     "piece": " ng",
+     "p": 0.0056
+    }
+   ]
+  },
+  {
+   "text": "Gần mực thì đen, gần đèn thì sáng",
+   "tokens": [
+    "G",
+    "ần",
+    " m",
+    "ực",
+    " thì",
+    " đen",
+    ",",
+    " gần",
+    " đèn",
+    " thì",
+    " sáng"
+   ],
+   "candidates": [
+    {
+     "piece": ",",
+     "p": 0.2286
+    },
+    {
+     "piece": " -",
+     "p": 0.1735
+    },
+    {
+     "piece": ".",
+     "p": 0.1213
+    },
+    {
+     "piece": " |",
+     "p": 0.0781
+    },
+    {
+     "piece": ":",
+     "p": 0.0478
+    },
+    {
+     "piece": "?",
+     "p": 0.0416
+    },
+    {
+     "piece": " là",
+     "p": 0.0387
+    },
+    {
+     "piece": " –",
+     "p": 0.0289
+    }
+   ]
+  },
+  {
+   "text": "Ăn quả nhớ kẻ trồng cây, uống nước nhớ",
+   "tokens": [
+    "Ă",
+    "n",
+    " quả",
+    " nhớ",
+    " kẻ",
+    " trồng",
+    " cây",
+    ",",
+    " uống",
+    " nước",
+    " nhớ"
+   ],
+   "candidates": [
+    {
+     "piece": " người",
+     "p": 0.4369
+    },
+    {
+     "piece": " nguồn",
+     "p": 0.0883
+    },
+    {
+     "piece": " sông",
+     "p": 0.0477
+    },
+    {
+     "piece": " nhà",
+     "p": 0.0467
+    },
+    {
+     "piece": " nơi",
+     "p": 0.0368
+    },
+    {
+     "piece": " c",
+     "p": 0.0253
+    },
+    {
+     "piece": " kẻ",
+     "p": 0.0251
+    },
+    {
+     "piece": " cây",
+     "p": 0.0201
+    }
+   ]
+  },
+  {
+   "text": "Hà Nội là thủ đô của",
+   "tokens": [
+    "H",
+    "à",
+    " Nội",
+    " là",
+    " thủ",
+    " đô",
+    " của"
+   ],
+   "candidates": [
+    {
+     "piece": " Việt",
+     "p": 0.848
+    },
+    {
+     "piece": " nước",
+     "p": 0.0458
+    },
+    {
+     "piece": " đất",
+     "p": 0.0356
+    },
+    {
+     "piece": " cả",
+     "p": 0.0335
+    },
+    {
+     "piece": " một",
+     "p": 0.0027
+    },
+    {
+     "piece": " Tổ",
+     "p": 0.0022
+    },
+    {
+     "piece": " quốc",
+     "p": 0.0022
+    },
+    {
+     "piece": " dân",
+     "p": 0.0019
+    }
+   ]
+  }
+ ]
+}
